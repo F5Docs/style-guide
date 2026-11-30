@@ -8,7 +8,7 @@ For a sample, see `example-reference.md`.
 
 ## What is a reference article?
 
-A reference article provides a structured, information-oriented description of a specific component, interface, or set of values in your product — for example, a list of configuration parameters, a table of CLI flags, or an API response schema.
+A reference article provides a structured, information-oriented description of a specific component, interface, or set of values in your product, for example, a list of configuration parameters, a table of CLI flags, or an API response schema.
 
 The purpose of a reference article is to present facts concisely and consistently. It does not instruct the reader how to accomplish a task. Users who need procedural guidance should read a how-to guide or installation guide instead.
 
@@ -17,7 +17,7 @@ Reference articles are often confused with how-to guides and conceptual topics. 
 | | Reference article | How-to guide | Conceptual topic |
 |---|---|---|---|
 | **Orientation** | Information-oriented: describes what something is, what values it accepts, and what it does. | Task-oriented: guides the user through a series of steps to achieve a result. | Understanding-oriented: explains why something works the way it does. |
-| **Structure** | Consistent, scannable entries — typically tables or structured lists. | Numbered steps with outcome sentences. | Prose with diagrams or examples. |
+| **Structure** | Consistent, scannable entries: typically tables or structured lists. | Numbered steps with outcome sentences. | Prose with diagrams or examples. |
 | **Assumed knowledge** | Assumes the reader knows what they are looking for and needs the exact details. | Assumes basic product knowledge; explains what to do and in what order. | Assumes the reader wants to build mental models, not complete a task. |
 | **Content** | Facts only: names, types, defaults, constraints, allowed values. | Actions and their expected outcomes. | Concepts, relationships, and background context. |
 
@@ -38,11 +38,11 @@ A well-written reference article:
 
 Before writing, identify:
 
-- **The subject.** A reference article covers one well-defined component — a configuration file, a set of API parameters, a CLI command, or a set of environment variables. Do not mix multiple unrelated components in a single article.
+- **The subject.** A reference article covers one well-defined component: a configuration file, a set of API parameters, a CLI command, or a set of environment variables. Do not mix multiple unrelated components in a single article.
 - **The entry format.** Decide whether the entries are best presented as a table, a definition list, or structured subsections. Tables work well for parameters with consistent attributes (name, type, required, default, description). Definition lists work well for a smaller set of entries with longer descriptions.
 - **The attributes each entry needs.** For parameters, this is typically: name, type, whether it is required, the default value, and a description. Identify all attributes before writing so every entry is consistent.
 - **The source of truth.** Reference documentation is most reliable when generated from or validated against source code. If auto-generation tooling exists for the component you are documenting, use it. If not, have a developer or subject matter expert review every entry before publication.
-- **What is out of scope.** A reference article does not explain when or why to use a parameter — it describes what the parameter is. Keep conceptual explanations in a linked concept topic and task-based instructions in a linked how-to guide.
+- **What is out of scope.** A reference article does not explain when or why to use a parameter. It describes what the parameter is. Keep conceptual explanations in a linked concept topic and task-based instructions in a linked how-to guide.
 
 ---
 
@@ -67,7 +67,7 @@ Before writing, identify:
   - Good: "The `api_key` parameter must be set before NGINX Agent starts."
 - **Mark optional and required entries explicitly.** Do not rely on the absence of a "Required" label to imply optional. State required or optional for every entry.
 - **Use parallel structure in every table and list.** Every description in a table column should follow the same grammatical pattern. All descriptions start with a verb phrase, or all are noun phrases.
-- **Use ALL_CAPS_PLACEHOLDERS for values the reader must supply.** In example values and code samples, use `YOUR_VALUE_HERE` rather than `<value>` or `$VALUE`. This is consistent with how-to guides and installation guides in this documentation set.
+- **Use `<ALL_CAPS_PLACEHOLDERS>` for values the reader must supply.** In example values and code samples, use `<YOUR_VALUE_HERE>` rather than `your_value_here` or `$VALUE`. This is consistent with how-to guides and installation guides in this documentation set.
 
 ---
 
@@ -78,7 +78,7 @@ Before writing, identify:
 | Overview | Required |
 | At least one entry section | Required |
 | References | Required |
-| Additional entry sections | Optional — add when entries fall into clearly distinct subsets |
+| Additional entry sections | Optional: add when entries fall into clearly distinct subsets |
 
 ---
 
@@ -95,10 +95,10 @@ Each respository has a set of required metadata fields that must be included in 
 **title**: Use a noun phrase identifying the component or set of entries. Do not use a verb phrase or start with "How to". Keep it under 60 characters.
 
 - Good: "NGINX Agent configuration parameters"
-- Good: "Instance Manager API — list instances"
+- Good: "Instance Manager API: list instances"
 - Bad: "How to configure NGINX Agent" or "Configuring NGINX Agent"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/reference/drip-coffee-maker-settings/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/reference/drip-coffee-maker-settings/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this article. Include the component name, all parameter names covered in the article, and common alternative phrasings such as "config", "settings", "options", or "parameters".
 
@@ -116,7 +116,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 Write two to four sentences. Cover what component or set of entries this article describes, what the reader can use this article to look up, and any important scope or version constraints.
 
-The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence independently meaningful. Do not start with "This article describes" — lead with the subject: "Use this reference to look up X" or "This page lists all Y parameters for Z."
+The Overview is the paragraph most likely to be surfaced verbatim by AI assistants. Make every sentence independently meaningful. Do not start with "This article describes." Lead with the subject: "Use this reference to look up X" or "This page lists all Y parameters for Z."
 
 Examples of good overview sentences:
 
@@ -127,7 +127,7 @@ Examples of good overview sentences:
 
 ## Entry sections
 
-Name each entry section after the subset of entries it contains. Use a noun phrase — "Request parameters", "Response fields", "Environment variables" — not a verb phrase.
+Name each entry section after the subset of entries it contains. Use a noun phrase ("Request parameters", "Response fields", "Environment variables"), not a verb phrase.
 
 Add a separate H2 entry section when entries fall into clearly distinct subsets with different attributes. For example, an API endpoint reference might have separate sections for General requirements, Request parameters, and Response fields, because each subset has different column structures.
 
@@ -205,4 +205,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

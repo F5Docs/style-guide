@@ -29,7 +29,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 ## Overview
 
-{Use this guide to [primary action] so that [outcome]. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence independently meaningful. Write two to four sentences covering: what the reader will do, what the primary feature does or enables, and what they will have when they finish. End with one sentence stating the intended audience and any assumed knowledge. Do not start with "This guide explains how to".}
+{Use this guide to [primary action] so that [outcome]. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants: make every sentence independently meaningful. Write two to four sentences covering: what the reader will do, what the primary feature does or enables, and what they will have when they finish. End with one sentence stating the intended audience and any assumed knowledge. Do not start with "This guide explains how to".}
 
 This quickstart guides you through:
 
@@ -63,17 +63,17 @@ Before you begin, ensure you have:
 
 ---
 
-{CONDITIONAL SECTION — Delete this section if a standalone installation guide exists. Add a link to the installation guide as the first item in Before you begin instead.}
+{CONDITIONAL SECTION: Delete this section if a standalone installation guide exists. Add a link to the installation guide as the first item in Before you begin instead.}
 
 ## Install {product or component name}
 
 {One sentence stating what this section installs and why it is required for this guide.}
 
-1. {Step — start with a verb.}
+1. {Step: start with a verb.}
 
-    ```{language} {code sample — use ALL_CAPS_PLACEHOLDERS for values the reader must supply} ```
+    ```{language} {code sample: use <ALL_CAPS_PLACEHOLDERS> for values the reader must supply} ```
 
-    {Outcome sentence — describe what the step does or what the reader should observe.}
+    {Outcome sentence: describe what the step does or what the reader should observe.}
 
 2. {Step.}
 
@@ -87,15 +87,15 @@ Before you begin, ensure you have:
 
 ---
 
-## Part 1: {Phase name — use a noun phrase describing the outcome, for example: "Configure {product}"}
+## Part 1: {Phase name: use an imperative verb phrase describing the outcome, for example: "Configure {product}"}
 
 {Optional: One sentence stating what the reader will accomplish in this part.}
 
-### Step 1.1: {Step name — use a bare infinitive verb phrase, for example: "Open the configuration file"}
+### Step 1.1: {Step name: use a bare infinitive verb phrase, for example: "Open the configuration file"}
 
 {Optional: One sentence providing context for this step, if the heading alone is not sufficient.}
 
-1. {Action — start with a verb. Orient the user first: state what file to open or screen to navigate to.}
+1. {Action: start with a verb. Orient the user first: state what file to open or screen to navigate to.}
 
     ```{language} {code sample} ```
 
@@ -152,17 +152,17 @@ Before you begin, ensure you have:
 
 {One sentence stating what a successful result looks like.}
 
-1. {Step — run a status or verification command, or describe the UI check.}
+1. {Step: run a status or verification command, or describe the UI check.}
 
     ```{language} {verification command} ```
 
-    {Outcome sentence — describe the expected output that confirms success.}
+    {Outcome sentence: describe the expected output that confirms success.}
 
     ```{language} {expected output sample} ```
 
 2. {Optional: additional verification step.}
 
-{Closing sentence — for example: "{Product} is now configured and ready for [next logical action]."}
+{Closing sentence, for example: "{Product} is now configured and ready for [next logical action]."}
 
 ---
 
@@ -170,9 +170,9 @@ Before you begin, ensure you have:
 
 Now that you have completed this guide, try the following to continue working with {product or feature}:
 
-- [{How-to guide title}]({link}) — {One sentence describing what it covers.}
-- [{Tutorial or second how-to title}]({link}) — {One sentence describing what it covers.}
-- [{Third guide title}]({link}) — {One sentence describing what it covers.}
+- [{How-to guide title}]({link}): {One sentence describing what it covers.}
+- [{Tutorial or second how-to title}]({link}): {One sentence describing what it covers.}
+- [{Third guide title}]({link}): {One sentence describing what it covers.}
 
 ### See also
 

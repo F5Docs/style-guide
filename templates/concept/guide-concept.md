@@ -18,7 +18,7 @@ Concept documents are often confused with overviews or reference topics. The tab
 |---|---|---|---|
 | **Orientation** | Understanding-oriented: explains what something is and why it matters. | Task-oriented: guides a reader through completing a specific goal. | Lookup-oriented: provides complete, structured facts about a product element. |
 | **Content** | Definitions, explanations, analogies, diagrams, use cases, and comparisons. | Numbered steps, prerequisites, and expected outcomes. | Parameters, options, return values, and constraints. |
-| **Reader need** | "I don't understand what this is." | "I know what I want to do — show me how." | "I know what this does — I need the exact details." |
+| **Reader need** | "I don't understand what this is." | "I know what I want to do, show me how." | "I know what this does, I need the exact details." |
 
 ---
 
@@ -41,7 +41,7 @@ Before writing, identify:
 - The audience's existing knowledge level. This determines which analogies will land, which related concepts you can assume, and how much background to provide.
 - The one or two diagrams that best illustrate the concept. Identify these before writing so the prose can be written to complement them.
 - The use cases that show the concept in practice. Concrete scenarios are the most effective way to make an abstract concept stick.
-- What this concept is not — the boundaries and common misconceptions. Defining what is out of scope prevents readers from misapplying the concept.
+- What this concept is not: the boundaries and common misconceptions. Defining what is out of scope prevents readers from misapplying the concept.
 
 ---
 
@@ -50,7 +50,7 @@ Before writing, identify:
 - **One concept per document.** If explaining the concept requires explaining another concept in depth, create a separate document for the second concept and link to it.
 - **Lead with a definition.** Give readers a clear, one- or two-sentence definition before providing background, use cases, or comparisons. A reader who cannot define the concept after the first paragraph will struggle with everything that follows.
 - **Use the inverted pyramid.** Start with the highest-level summary and work progressively toward detail. Readers who only need the overview can stop early; readers who need depth can keep reading.
-- **Prefer analogies over jargon.** When a concept is abstract, connect it to something the reader already knows. Analogies should be universal — avoid cultural, age-specific, or pop-culture references that may not translate.
+- **Prefer analogies over jargon.** When a concept is abstract, connect it to something the reader already knows. Analogies should be universal. Avoid cultural, age-specific, or pop-culture references that may not translate.
 - **Diagrams belong near the top.** Place the primary diagram directly after the definition. A well-placed diagram helps readers build a mental model before they read the detail. Use numbered callouts and a legend for complex diagrams.
 - **Use cases carry the weight.** Abstract explanations are forgotten; concrete scenarios are remembered. Every concept document should have at least one use case that shows a real reader with a real problem using the concept to solve it.
 - **Define what this concept is not.** Explicitly ruling out common misconceptions or near-synonyms prevents misapplication and reduces support questions.
@@ -64,7 +64,7 @@ Before writing, identify:
   - Bad: "It affects the final taste significantly."
   - Good: "Extraction yield affects the final taste of the brewed coffee significantly."
 - **Make definitions self-contained.** The definition must be understandable in isolation. Do not rely on context from earlier sections.
-- **Use parallel structure in lists.** Every bullet in a list should follow the same grammatical pattern — all noun phrases, or all starting with a verb.
+- **Use parallel structure in lists.** Every bullet in a list should follow the same grammatical pattern: all noun phrases, or all starting with a verb.
 - **Mark optional content explicitly.** Use "(Optional)" at the start of any section or paragraph that not every reader will need, such as historical background or advanced comparisons.
 - **Write alt text for every image.** Describe what the image shows and what it communicates, not just what it depicts.
   - Bad: `![Coffee](coffee-img.jpg)`
@@ -76,12 +76,12 @@ Before writing, identify:
 
 | Section | Required? |
 |---|---|
-| Introduction paragraph | Optional — use when the concept needs context before the definition |
+| Introduction paragraph | Optional: use when the concept needs context before the definition |
 | Definition | Required |
-| Visual aid or diagram | Optional — use when a diagram simplifies a relationship, process, or hierarchy that text alone cannot convey clearly |
-| Background | Optional — use when historical or industry context is essential for understanding |
-| Use cases | Required — include at least one |
-| Comparison table | Optional — use when the concept has two or more distinct types, versions, or direct predecessors |
+| Visual aid or diagram | Optional: use when a diagram simplifies a relationship, process, or hierarchy that text alone cannot convey clearly |
+| Background | Optional: use when historical or industry context is essential for understanding |
+| Use cases | Required: include at least one |
+| Comparison table | Optional: use when the concept has two or more distinct types, versions, or direct predecessors |
 | References | Required |
 
 ---
@@ -96,12 +96,12 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Check an existing document for the same product if you are unsure which name to use.
 
-**title**: Use a noun phrase that names the concept directly. Do not use "Understanding X" or "About X" — these add words without adding meaning.
+**title**: Use a noun phrase that names the concept directly. Do not use "Understanding X" or "About X." These add words without adding meaning.
 
 - Good: "Coffee extraction"
 - Bad: "Understanding coffee extraction" or "About the coffee extraction process"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/concepts/coffee-extraction/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/concepts/coffee-extraction/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this document. Include the concept name, related terms, common synonyms, and the product or domain context.
 
@@ -117,17 +117,17 @@ Each respository has a set of required metadata fields that must be included in 
 
 ## Introduction paragraph (optional)
 
-Open with one to three sentences that set the stage for the definition. Use this section when the concept requires context before it can be meaningfully defined — for example, when the reader needs to understand a problem before understanding the solution.
+Open with one to three sentences that set the stage for the definition. Use this section when the concept requires context before it can be meaningfully defined, for example, when the reader needs to understand a problem before understanding the solution.
 
 Apply the inverted pyramid: start at the highest level and work toward the definition. Skip this section and go straight to the definition if the concept is self-contained.
 
-Do not start with "This document explains" — that is redundant. Lead with the relevance: "When water meets ground coffee, a precise chemical process determines everything about the cup."
+Do not start with "This document explains." That is redundant. Lead with the relevance: "When water meets ground coffee, a precise chemical process determines everything about the cup."
 
 ---
 
 ## Definition section
 
-The definition section is required and should appear first or immediately after the introduction. It is the section most likely to be surfaced verbatim by AI assistants — every sentence must stand on its own.
+The definition section is required and should appear first or immediately after the introduction. It is the section most likely to be surfaced verbatim by AI assistants. Every sentence must stand on its own.
 
 Write a clear, one- or two-sentence definition of the concept. Then expand it by covering:
 
@@ -135,10 +135,10 @@ Write a clear, one- or two-sentence definition of the concept. Then expand it by
 - What it is not, or what it is commonly confused with
 - How it fits into the broader product or system
 
-Use an analogy when the concept is abstract. Choose analogies that are universal — avoid cultural, age-specific, or regional references. A good analogy bridges from something the reader already knows to something they do not yet understand.
+Use an analogy when the concept is abstract. Choose analogies that are universal. Avoid cultural, age-specific, or regional references. A good analogy bridges from something the reader already knows to something they do not yet understand.
 
-- Good: "Extraction is to coffee what steeping is to tea — both use water to draw flavor compounds out of a solid into a liquid."
-- Bad: "Extraction works like a DJ mixing a track — you control which frequencies come through."
+- Good: "Extraction is to coffee what steeping is to tea: both use water to draw flavor compounds out of a solid into a liquid."
+- Bad: "Extraction works like a DJ mixing a track, and you control which frequencies come through."
 
 Define the scope explicitly. State what this document covers and what it does not.
 
@@ -176,7 +176,7 @@ For complex diagrams, use numbered callouts inside the diagram and provide a leg
 
 ## Background section (optional)
 
-Include background when historical or industry context is essential to understanding the concept — not just interesting. Ask: would a reader be confused or misled without this information? If not, leave it out.
+Include background when historical or industry context is essential to understanding the concept, not just interesting. Ask: would a reader be confused or misled without this information? If not, leave it out.
 
 Background may cover:
 
@@ -184,7 +184,7 @@ Background may cover:
 - Historical decisions that explain current behaviour
 - Industry or regulatory context that shapes how the concept is used
 
-Keep this section short. Background that runs longer than a few paragraphs usually contains content that belongs elsewhere — either in the definition, a use case, or a separate concept document.
+Keep this section short. Background that runs longer than a few paragraphs usually contains content that belongs elsewhere: either in the definition, a use case, or a separate concept document.
 
 ---
 
@@ -272,4 +272,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

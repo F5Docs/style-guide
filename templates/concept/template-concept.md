@@ -1,5 +1,5 @@
 ---
-title: {Concept name — use a noun phrase, not "Understand X" or "About X"}
+title: {Concept name: use a noun phrase, not "Understand X" or "About X"}
 description: >
   {Sentence 1: what the concept is, in plain language. Write in plain prose and avoid jargon.}
   {Sentence 2: why it matters to the reader or what it enables.}
@@ -17,11 +17,11 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 > This template includes writing instructions and boilerplate text that you can customize, use as-is, or completely replace with your own text. This text is indicated in {curly brackets}. Make sure you replace the placeholders with your own text.
 
-{Optional introduction — one to three sentences setting the stage before the definition. Use when the concept requires context before it can be meaningfully defined. Lead with relevance, not "This document explains". Skip this paragraph and go straight to the definition if the concept is self-contained.}
+{Optional introduction: one to three sentences setting the stage before the definition. Use when the concept requires context before it can be meaningfully defined. Lead with relevance, not "This document explains". Skip this paragraph and go straight to the definition if the concept is self-contained.}
 
 ## What is {concept name}
 
-{Write a clear, one- or two-sentence definition. This section is the most likely to be surfaced verbatim by AI assistants — every sentence must stand on its own.}
+{Write a clear, one- or two-sentence definition. This section is the most likely to be surfaced verbatim by AI assistants: every sentence must stand on its own.}
 
 {Expand the definition by covering what the concept is not, what it is commonly confused with, and how it fits into the broader product or system.}
 
@@ -48,15 +48,15 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 ## {Optional: Background}
 
-{Include when historical or industry context is essential to understanding the concept — not just interesting. Cover how or why the concept was designed the way it was, or the context that shapes how it is used. Keep this section short. Remove if not needed.}
+{Include when historical or industry context is essential to understanding the concept, not just interesting. Cover how or why the concept was designed the way it was, or the context that shapes how it is used. Keep this section short. Remove if not needed.}
 
 ---
 
 ## Use cases
 
-{Include at least one use case. Name a specific reader type, describe the problem or situation they face, and show how the concept helps them. Use cases are narrative, not procedural — do not use numbered steps.}
+{Include at least one use case. Name a specific reader type, describe the problem or situation they face, and show how the concept helps them. Use cases are narrative, not procedural: do not use numbered steps.}
 
-### {Use case title — name the scenario, for example: "Choose a brew method for a large batch"}
+### {Use case title: name the scenario, for example: "Choose a brew method for a large batch"}
 
 {Reader type} {faces this situation or problem}. {Explain how the concept helps them resolve or understand it.}
 

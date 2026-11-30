@@ -12,7 +12,7 @@ last-reviewed: 2026-04-02
 
 ## Guidance
 
-Use bold for UI labels, UI element names, and key terms that users must identify or interact with. Use it sparingly — overuse dilutes its value.
+Use bold for UI labels, UI element names, and key terms that users must identify or interact with. Use it sparingly. Overuse dilutes its value.
 
 ## Examples
 
@@ -39,7 +39,7 @@ Specific bold conventions:
 - Commands: bold when referenced in prose; use code formatting in procedures
 - Database keys: bold, all lowercase
 
-Parameter names, file paths, IP addresses, and other literal strings the user must type or match exactly use inline code, not bold. See [Code blocks](code-blocks.md).
+Parameter names, file names, file paths, IP addresses, and other literal strings the user must type or match exactly use inline code, not bold. See [Code blocks](code-blocks.md).
 
 ## Related
 

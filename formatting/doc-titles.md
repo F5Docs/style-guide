@@ -45,7 +45,7 @@ Every doc title must be unique. Duplicate titles make it harder for users and se
 A unique title doesn't prevent duplicate-content problems on its own. Every page sets a `canonical` front matter key identifying the URL path of the authoritative version of its content. See the [metadata reference](../templates/metadata-reference.md) for how to fill in `canonical` and other front matter keys.
 
 ### Format
-Use sentence case. Start with the most important word — typically an imperative verb for tasks, or a noun for concepts and reference topics:
+Use sentence case. Start with the most important word: typically an imperative verb for tasks, or a noun for concepts and reference topics.
 
 - Tasks: "Install on bare metal," "Configure rate limiting"
 - Concepts: "Rate limiting overview," "Health monitor types"

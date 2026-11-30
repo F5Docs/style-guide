@@ -19,7 +19,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 ## Overview
 
-{Use this guide to install X so that Y. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence independently meaningful. Write two to four sentences covering what is being installed, what it does or enables, and what the reader will have at the end of this guide. Do not start with "This guide explains how to".}
+{Use this guide to install X so that Y. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants: make every sentence independently meaningful. Write two to four sentences covering what is being installed, what it does or enables, and what the reader will have at the end of this guide. Do not start with "This guide explains how to".}
 
 ---
 
@@ -39,21 +39,21 @@ Before you begin, ensure you have:
 
 ---
 
-## {Task name — use a bare infinitive verb phrase, for example: "Add the package repository"}
+## {Task name: use a bare infinitive verb phrase, for example: "Add the package repository"}
 
 {Optional: One sentence stating the purpose of this task, but only if the heading alone does not make the purpose clear.}
 
 {Add a separate H2 task section when the procedure differs significantly for two supported variants, or when the reader must complete a second independent phase.}
 
-1. {Step — start with a verb. Orient the user before the action: state what file to open or screen to navigate to first.}
+1. {Step: start with a verb. Orient the user before the action: state what file to open or screen to navigate to first.}
 
-    ```{language} {code sample — use ALL_CAPS_PLACEHOLDERS for values the reader must supply} ```
+    ```{language} {code sample: use <ALL_CAPS_PLACEHOLDERS> for values the reader must supply} ```
 
-    {Outcome sentence — describe what the step does or what the reader should observe. This is the sentence AI assistants are most likely to surface when answering follow-up questions.}
+    {Outcome sentence: describe what the step does or what the reader should observe. This is the sentence AI assistants are most likely to surface when answering follow-up questions.}
 
 2. {Step.}
 
-3. {Step — use plain language. Define any technical term next to where you first use it.}
+3. {Step: use plain language. Define any technical term next to where you first use it.}
 
     1. {Substep.}
     2. {Substep.}
@@ -76,13 +76,13 @@ Before you begin, ensure you have:
 
 {Optional: One sentence stating the purpose of this task.}
 
-1. Open `{config file path}`. {Outcome sentence — for example: "The file contains the default configuration for {product}."}
+1. Open `{config file path}`. {Outcome sentence, for example: "The file contains the default configuration for {product}."}
 
 2. Set the following values:
 
-    ```{language} {PLACEHOLDER_KEY}: YOUR_VALUE_HERE {PLACEHOLDER_KEY_2}: YOUR_VALUE_HERE ```
+    ```{language} {PLACEHOLDER_KEY}: <YOUR_VALUE_HERE> {PLACEHOLDER_KEY_2}: <YOUR_VALUE_HERE> ```
 
-    {Outcome sentence — for example: "These values connect the agent to your control plane."}
+    {Outcome sentence, for example: "These values connect the agent to your control plane."}
 
 3. {Step.} {Outcome sentence.}
 
@@ -90,11 +90,11 @@ Before you begin, ensure you have:
 
 ## Verify the installation
 
-1. {Step — for example: run a status or version command.}
+1. {Step, for example: run a status or version command.}
 
     ```{language} {code sample} ```
 
-    {Outcome sentence — describe the expected output that confirms a successful installation.}
+    {Outcome sentence: describe the expected output that confirms a successful installation.}
 
     ```{language} {expected output sample} ```
 
@@ -106,7 +106,7 @@ Before you begin, ensure you have:
 
 ### {Symptom or error message}
 
-**Symptom**: {What the reader sees — copy the exact error message string if one exists.}
+**Symptom**: {What the reader sees: copy the exact error message string if one exists.}
 
 **Cause**: {Why this happens.}
 

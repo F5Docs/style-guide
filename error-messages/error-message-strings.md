@@ -25,23 +25,23 @@ Write error messages as complete strings with placeholders, not as concatenated 
 
 ### Placeholder as object
 **Do:**
-> `"connection to \"%s\" failed"`
+> `"could not connect to \"%s\""`
 
 > `"could not write to \"%s\""`
 
 ### Placeholder as attribute
 **Do:**
-> `"invalid value for \"%s\": expected integer"`
+> `"\"%s\": must be an integer"`
 
 > `"limit_req zone \"%V\": no space left"`
 
 ### Multiple placeholders
 **Do:**
-> `"connection to \"%s\" failed: %s"`
+> `"could not connect to \"%s\": %s"`
 
 ### Concatenation
 **Don't:**
-> `"connection to " + server_name + " failed: " + error_message`
+> `"could not connect to " + server_name + ": " + error_message`
 
 > `"upstream " + name + " not found"`
 
@@ -50,8 +50,8 @@ Write error messages as complete strings with placeholders, not as concatenated 
 ### Use placeholders, not concatenation
 Build error strings as a single complete string with placeholders, not by joining fragments at runtime. Concatenated strings render correctly in English but break in other languages where word order differs.
 
-- Don't: `"connection to " + server_name + " failed"`
-- Do: `"connection to \"%s\" failed"`
+- Don't: `"could not connect to " + server_name`
+- Do: `"could not connect to \"%s\""`
 
 Once concatenation is in the codebase it is difficult to remove. Translators cannot reorder fragments to match target language word order.
 
@@ -71,7 +71,7 @@ The colon is language-neutral and sidesteps agreement entirely.
 
 When the placeholder is the object of a verb or preposition, normal sentence structure works:
 
-> `"connection to \"%s\" failed"`
+> `"could not connect to \"%s\""`
 
 > `"could not write to \"%s\""`
 
@@ -79,7 +79,7 @@ When the placeholder is the object of a verb or preposition, normal sentence str
 
 When the placeholder identifies what has a problem, use a colon to separate the identifier from the description:
 
-> `"invalid value for \"%s\": expected integer"`
+> `"\"%s\": must be an integer"`
 
 > `"limit_req zone \"%V\": no space left"`
 
@@ -87,7 +87,7 @@ When the placeholder identifies what has a problem, use a colon to separate the 
 
 When a string contains more than one placeholder, the first typically identifies the subject or context and the second provides detail:
 
-> `"connection to \"%s\" failed: %s"`
+> `"could not connect to \"%s\": %s"`
 
 ### Common placeholder formats
 
@@ -106,7 +106,7 @@ Enclose placeholder values in quotes when they represent a name or identifier:
 
 > `"zone_sync \"%V\": too small"`
 
-> `"connection to \"%s\" failed: %s"`
+> `"could not connect to \"%s\": %s"`
 
 ## Related
 

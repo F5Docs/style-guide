@@ -12,7 +12,7 @@ last-reviewed: 2026-08-31
 
 ## Guidance
 
-F5 Modern Voice makes content simple, clear, and relevant. Write at an 8th–9th grade reading level. Sound like a trusted advisor talking to a professional peer — not a lawyer or a professor.
+F5 Modern Voice makes content simple, clear, and relevant. Write at an 8th-9th grade reading level. Sound like a trusted advisor talking to a professional peer, not a lawyer or a professor.
 
 ## The five principles
 
@@ -37,7 +37,7 @@ F5 Modern Voice makes content simple, clear, and relevant. Write at an 8th–9th
 
 ## Notes
 
-Consistency in product names and UI elements is required. Consistency in format and approach across topics is not a goal — customer satisfaction is more important than uniformity.
+Consistency in product names and UI elements is required. Consistency in format and approach across topics is not a goal: customer satisfaction is more important than uniformity.
 
 **The Cardinal Rule:** "Don't make any change that will sound unnatural to native speakers of English."
 

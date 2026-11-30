@@ -23,7 +23,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 {Month Day, Year}
 
-{Optional: High-level summary — one to three sentences summarizing the most important changes in this release. Omit for small releases.}
+{Optional: High-level summary: one to three sentences summarizing the most important changes in this release. Omit for small releases.}
 
 ---
 
@@ -39,7 +39,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 This release includes the following updates:
 
-- **{Feature title — concise noun phrase summarizing the feature}**
+- **{Feature title: concise noun phrase summarizing the feature}**
 
   {Two to four sentences. Describe what the feature does and how it benefits the user. Answer: "What can I now do that I could not do before?" Link to the full documentation.}
 
@@ -51,7 +51,7 @@ This release includes the following updates:
 
 This release has the following changes to default behavior:
 
-- **{Change title — concise noun phrase summarizing the change}**
+- **{Change title: concise noun phrase summarizing the change}**
 
   {One to three sentences. Describe what changed, what the previous behavior was, and what the new behavior is. Link to the documentation that covers the new behavior.}
 

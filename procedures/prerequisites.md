@@ -29,7 +29,7 @@ State prerequisites as conditions the user must meet before starting, not as res
 
 ## Notes
 
-Do not list the previous task in a sequence as a prerequisite — if the user is following a workflow, assume they completed the prior step.
+Do not list the previous task in a sequence as a prerequisite. If the user is following a workflow, assume they completed the prior step.
 
 Write prerequisites as conditions, not instructions. If the user needs to take action to meet a prerequisite, that action belongs in its own task.
 

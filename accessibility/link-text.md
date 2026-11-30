@@ -36,7 +36,7 @@ Use the page title or a clear description of the destination as link text when p
 
 Do not bold hyperlinks. Links are already visually distinct through underline and color styling applied by the publishing system.
 
-Avoid linking the same text to different destinations in the same document — it creates confusion for screen reader users who navigate by links.
+Avoid linking the same text to different destinations in the same document. This creates confusion for screen reader users who navigate by links.
 
 Avoid bare URLs as link text in prose. A bare URL is acceptable in a reference list or when the URL itself is the content the user needs to copy.
 

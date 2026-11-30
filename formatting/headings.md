@@ -12,7 +12,7 @@ last-reviewed: 2026-04-02
 
 ## Guidance
 
-Use sentence case for all headings — capitalize only the first word and proper nouns. Use active, imperative verbs in task headings, not gerunds. Don't end headings with a period.
+Use sentence case for all headings: capitalize only the first word and proper nouns. Use active, imperative verbs in task headings, not gerunds. Don't end headings with a period.
 
 ## Examples
 

@@ -10,7 +10,7 @@ For a sample, see `example-landing-page.md`.
 
 A landing page sits at the root of a product's documentation. It introduces the product in a few sentences and then routes the reader to the most important content using cards, organized into one or more sections.
 
-A landing page does not teach or instruct. It contains little to no procedural content of its own — it is a hub, not a destination. Readers who need to learn a concept or complete a task should be routed, via a card, to a concept document or how-to guide.
+A landing page does not teach or instruct. It contains little to no procedural content of its own. It is a hub, not a destination. Readers who need to learn a concept or complete a task should be routed, via a card, to a concept document or how-to guide.
 
 Landing pages are often confused with concept documents or overview pages. The table below shows the key differences.
 
@@ -18,7 +18,7 @@ Landing pages are often confused with concept documents or overview pages. The t
 |---|---|---|---|
 | **Orientation** | Navigation-oriented: helps readers find the right content fast. | Understanding-oriented: explains what something is and why it matters. | Task-oriented: guides a reader through completing a specific goal. |
 | **Content** | A short product introduction plus card sections that link elsewhere. | Definitions, explanations, analogies, diagrams, use cases. | Numbered steps, prerequisites, and expected outcomes. |
-| **Reader need** | "I'm new here — where do I go?" | "I don't understand what this is." | "I know what I want to do — show me how." |
+| **Reader need** | "I'm new here, where do I go?" | "I don't understand what this is." | "I know what I want to do, show me how." |
 | **Length** | Short. A few sentences plus links. | Medium to long. | As long as the task requires. |
 
 ---
@@ -29,7 +29,7 @@ A well-written landing page:
 
 - Gives a new reader a fast, accurate first impression of what the product does.
 - Routes readers to the handful of pages that matter most, instead of a full table of contents.
-- Surfaces the current highest-priority content — a new feature, the most common install path, or the latest release — above older, less relevant material.
+- Surfaces the current highest-priority content (a new feature, the most common install path, or the latest release) above older, less relevant material.
 - Gives AI assistants and search engines a single, authoritative summary of the product to cite when answering "what is X" queries.
 
 ---
@@ -42,7 +42,7 @@ Before writing, identify:
 - The single most important next step for a brand-new reader. This becomes the one card in Featured content, and is almost always a "get started" or install page.
 - The three or four tasks or topics a typical reader looks for next. These become the cards in the section below Featured content.
 - Whether this product is part of a larger family or bundle (for example, a platform console that manages several related products). If so, plan a components section at the bottom of the page.
-- Whether the product has secondary content worth surfacing on its own — workshops, an API, RBAC, a glossary, or release notes. These become a "More information" section.
+- Whether the product has secondary content worth surfacing on its own: workshops, an API, RBAC, a glossary, or release notes. These become a "More information" section.
 
 ---
 
@@ -52,7 +52,7 @@ Before writing, identify:
 - **One card, one destination.** Never point two cards at the same URL. If you are tempted to, merge them into one card.
 - **Limit Featured content to three cards.** Any card past the third will not render. One card renders full width; two render at half width each; three stack in an inverse pyramid. Use one full-width card for the single most important action.
 - **Write card descriptions like teasers, not summaries.** Aim for 10 words or fewer per card. The title carries the "what"; the description carries the "why click this."
-- **Order sections by reader priority, not internal structure.** Put the content most readers need first — typically "get started" — and push reference-style content (API, glossary, changelog) into "More information" at the bottom.
+- **Order sections by reader priority, not internal structure.** Put the content most readers need first (typically "get started") and push reference-style content (API, glossary, changelog) into "More information" at the bottom.
 - **Do not duplicate navigation.** A landing page is not a sitemap. Only include cards for the pages that matter most; do not attempt to list every page in the section.
 - **Use `brandIcon`, not `icon`, for related products.** In a components section, use each product's real logo (`brandIcon`) so readers can visually recognize sibling products. Reserve the generic `icon` parameter (Lucide icons) for task-oriented cards within this product.
 - **Lead with what the product does, not what it is called.** The title already states the name. The first sentence of About should state the value.
@@ -61,7 +61,7 @@ Before writing, identify:
 - **Name specific capabilities.** Avoid vague value statements that could describe any product.
   - Bad: "Brew Console helps you work more efficiently."
   - Good: "Brew Console lets you track extraction targets, manage maintenance schedules, and monitor firmware versions."
-- **Use exact product names consistently.** Never shorten a product name inconsistently across cards — pick one short form (if any) and use it everywhere on the page.
+- **Use exact product names consistently.** Never shorten a product name inconsistently across cards. Pick one short form (if any) and use it everywhere on the page.
 - **Make every card description self-contained.** Write it so it makes sense without the card title next to it.
 - **Write descriptive link text inside card titles.** Card titles are used as the link text.
 
@@ -72,10 +72,10 @@ Before writing, identify:
 | Section | Required? |
 |---|---|
 | About | Required |
-| Featured content | Required — at least one card |
-| Named topic sections (for example, "Workshops") | Optional — add when a distinct content group deserves its own callout |
-| More information | Recommended — group secondary and reference-style links here |
-| {Product family} components | Conditional — include only when the product is part of a bundle or family |
+| Featured content | Required: at least one card |
+| Named topic sections (for example, "Workshops") | Optional: add when a distinct content group deserves its own callout |
+| More information | Recommended: group secondary and reference-style links here |
+| {Product family} components | Conditional: include only when the product is part of a bundle or family |
 
 ---
 
@@ -87,11 +87,11 @@ Before writing, identify:
 
 **f5-product**: The product name, used for internal catalogue and search. Case-sensitive.
 
-**title**: The product name as it should appear as the page heading. Do not add "Documentation" or "Overview" — the page itself makes that clear.
+**title**: The product name as it should appear as the page heading. Do not add "Documentation" or "Overview." The page itself makes that clear.
 
-**url**: This page's own URL path, for example `/f5-kitchen/`. Required because a landing page is an index page (`_index.md`) — Hugo does not derive its URL implicitly the way it does for leaf pages.
+**url**: This page's own URL path, for example `/f5-kitchen/`. Required because a landing page is an index page (`_index.md`); Hugo does not derive its URL implicitly the way it does for leaf pages.
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **f5-landing-page**: Always `true`. This tells the theme to render this page using the landing page layout instead of a standard content page.
 
@@ -102,13 +102,13 @@ Before writing, identify:
 **description**: Two to three sentences summarizing the page. This text may appear in search engine results, assistant citations, and doc portal previews. Write in plain prose and avoid jargon. Cover:
 
 - Sentence 1: what the product is and the core value it provides
-- Sentence 2: what it's part of, or the problem it solves — mention the parent product family if applicable
+- Sentence 2: what it's part of, or the problem it solves; mention the parent product family if applicable
 
 **personas**: The roles the page is for. Accepted values: `devops`, `netops`, `secops`, `support`. List every role that applies.
 
 ### Recommended fields
 
-**f5-subtitle**: A short phrase displayed directly beneath the page title on the rendered page. This is the first thing a reader sees — make it a value statement, not a tagline.
+**f5-subtitle**: A short phrase displayed directly beneath the page title on the rendered page. This is the first thing a reader sees. Make it a value statement, not a tagline.
 
 **weight**: Controls sort order relative to sibling sections. Lower numbers appear first. Omit if the product does not need to be pinned to a specific position.
 
@@ -122,9 +122,9 @@ Landing pages are built from two shortcodes: `card-section`, which groups cards 
 
 | Parameter | Values | Purpose |
 |---|---|---|
-| `showAsCards` | `"true"` | Include on every card-section for consistency with existing landing pages. |
+| `showAsCards` | `"true"` | Include on every card-section for consistency with existing landing pages, except on Components sections (see below). |
 | `isFeaturedSection` | `"true"` / `"false"` | Set `"true"` only on the Featured content section. Applies distinct styling to call out the section as the primary entry point. |
-| `title` | free text | Use only on a components section, to label a category (for example, `"Kubernetes solutions"`). Omit on regular card sections — use a Markdown heading above the shortcode instead. |
+| `title` | free text | Use only on a components section, to label a category (for example, `"Kubernetes solutions"`). Omit on regular card sections: use a Markdown heading above the shortcode instead. |
 
 ### card parameters
 
@@ -152,10 +152,10 @@ A card-section arranges its cards based on how many it contains:
 Write two to four sentences. Cover:
 
 - What the product does, in plain language
-- The specific capabilities that make it useful — avoid vague claims like "enables efficiency"
+- The specific capabilities that make it useful; avoid vague claims like "enables efficiency"
 - If the product is part of a family, one sentence naming that family and linking to the components section (`#{product-family-slug}-components`)
 
-This section is the one most likely to be quoted verbatim by an AI assistant answering "what is {product}" — make every sentence stand on its own.
+This section is the one most likely to be quoted verbatim by an AI assistant answering "what is {product}." Make every sentence stand on its own.
 
 ---
 
@@ -177,15 +177,15 @@ Add further card-sections, each under its own heading, for the remaining tasks a
 
 Use "More information" as the final card-section on the page for secondary or reference-style links: RBAC, API docs, glossary, changelog, and release notes. Readers who need these know to look for them, so they do not need top billing.
 
-Name each heading after the reader's goal, not the internal feature name — "Secure your fleet," not "Security module."
+Name each heading after the reader's goal, not the internal feature name: "Secure your fleet," not "Security module."
 
 ---
 
 ## Components section (conditional)
 
-Include this section only if the product is one part of a larger family — for example, a platform console that manages several related products, or a product with multiple deployment options documented separately.
+Include this section only if the product is one part of a larger family, for example, a platform console that manages several related products, or a product with multiple deployment options documented separately.
 
-Group related products under one or more `card-section` blocks that use the `title` parameter instead of a Markdown heading, and use `brandIcon` on every card so readers recognize each product by its logo. Do not set `showAsCards` or `isFeaturedSection` on these sections — they use a different, logo-forward layout.
+Group related products under one or more `card-section` blocks that use the `title` parameter instead of a Markdown heading, and use `brandIcon` on every card so readers recognize each product by its logo. Do not set `showAsCards` or `isFeaturedSection` on these sections. They use a different, logo-forward layout.
 
 If the product stands alone, remove this section entirely.
 
@@ -220,4 +220,4 @@ Please follow these guidelines when writing and formatting landing page content.
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Write every card description so it makes sense on its own, without its card title alongside it.
-- Keep card descriptions to roughly 10 words or fewer — write a teaser, not a summary.
+- Keep card descriptions to roughly 10 words or fewer. Write a teaser, not a summary.

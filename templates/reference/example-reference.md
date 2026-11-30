@@ -1,5 +1,5 @@
 ---
-title: Drip coffee maker — settings and indicators
+title: Drip coffee maker settings and indicators
 description: >
   Use this reference to look up all user-configurable settings and indicator light states for a
   standard drip coffee maker. Each entry includes the setting name, accepted values, the default

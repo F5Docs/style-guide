@@ -38,7 +38,7 @@ A well-written installation guide:
 
 Before writing, identify:
 
-- The target platform. Write one installation guide per platform. Do not combine Linux and Windows steps in a single guide — the conditional branching makes the guide harder to follow and harder for AI to extract.
+- The target platform. Write one installation guide per platform. Do not combine Linux and Windows steps in a single guide. The conditional branching makes the guide harder to follow and harder for AI to extract.
 - The exact install path. There is often more than one way to install software (package manager, binary download, container, source). Choose the recommended method and document only that one. Link to alternatives at the bottom.
 - Every prerequisite the user must satisfy before running the first command. Missing prerequisites are the most common cause of installation failures and support requests.
 - The verification steps that confirm a successful installation. A guide that ends at "install complete" without verification leaves the user uncertain.
@@ -52,19 +52,19 @@ Before writing, identify:
 - **One install method per guide.** If multiple install methods exist, document the recommended one. Mention alternatives only by linking to a separate document.
 - **Number every step.** Numbered steps are easiest to follow. Do not use unnumbered prose for steps, even if a task has only one step.
 - **Add an outcome sentence after every command.** State what the command does or what the reader should observe.
-- **Show expected output.** After commands that produce output the reader must verify — such as a version check or a status command — show a truncated example of the expected output. This lets readers confirm they are on the right path without guessing.
+- **Show expected output.** After commands that produce output the reader must verify (such as a version check or a status command), show a truncated example of the expected output. This lets readers confirm they are on the right path without guessing.
 - **Test your instructions end to end.** Run through every step on a clean machine or VM that matches the target platform. This uncovers omitted steps, version mismatches, and permissions gaps. If you cannot test them yourself, have a developer or subject matter expert demonstrate the steps.
 - **Re-test after every notable product release.** Package names, configuration keys, and service names can change between releases. Re-test end to end whenever a significant release affects the product you are documenting.
 - **Minimise links within the guide.** Keep users on a single page. Provide links to supporting or background information in the References section, not inline.
 - **One idea per sentence.** Split long compound sentences so each sentence makes one point.
   - Bad: "Open the config file, which is located at /etc/nginx-agent/nginx-agent.conf, and replace the token value with the key you copied from the console."
-  - Good: "Open `/etc/nginx-agent/nginx-agent.conf`. Replace `YOUR_DATA_PLANE_KEY_HERE` with the data plane key you copied from NGINX One Console."
+  - Good: "Open `/etc/nginx-agent/nginx-agent.conf`. Replace `<YOUR_DATA_PLANE_KEY_HERE>` with the data plane key you copied from NGINX One Console."
 - **Use exact names consistently.** If the product is "NGINX Agent", never shorten it to "the agent" mid-guide.
 - **Avoid implicit pronouns.** Replace "it", "this", and "they" with the actual noun.
   - Bad: "Reload it to apply the changes."
   - Good: "Reload NGINX Agent to apply the changes."
-- **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `ALL_CAPS_PLACEHOLDERS` for values the reader must supply — for example, `YOUR_DATA_PLANE_KEY_HERE` or `YOUR_INSTANCE_IP_HERE`.
-- **Use parallel structure in lists.** Every bullet or numbered step should follow the same grammatical pattern — all start with a verb, or all are noun phrases.
+- **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `<ALL_CAPS_PLACEHOLDERS>` for values the reader must supply, for example, `<YOUR_DATA_PLANE_KEY_HERE>` or `<YOUR_INSTANCE_IP_HERE>`.
+- **Use parallel structure in lists.** Every bullet or numbered step should follow the same grammatical pattern: all start with a verb, or all are noun phrases.
 - **Mark optional content explicitly.** Use "(Optional)" at the start of any step, section, or field that not every reader will need.
 - **Copy error strings verbatim into Troubleshooting.** Copying the exact error string into the Symptom field is the single most effective thing you can do to make troubleshooting content discoverable.
 
@@ -79,8 +79,8 @@ Before writing, identify:
 | At least one task section | Required |
 | Verify the installation | Required |
 | References | Required |
-| Troubleshooting | Conditional — include when two or more common failure modes exist |
-| Additional task sections | Optional — add for distinct installation phases such as download, install, and configure |
+| Troubleshooting | Conditional: include when two or more common failure modes exist |
+| Additional task sections | Optional: add for distinct installation phases such as download, install, and configure |
 
 ---
 
@@ -99,7 +99,7 @@ Each respository has a set of required metadata fields that must be included in 
 - Good: "Install NGINX Agent on Ubuntu"
 - Bad: "How to install NGINX Agent on Ubuntu" or "Installing NGINX Agent"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/install/drip-coffee-maker/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/install/drip-coffee-maker/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this guide. Include the product name, package name, CLI commands used in the guide, the platform and version, and common alternative phrasings such as "setup", "deploy", or "get started".
 
@@ -117,7 +117,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 Write two to four sentences. Cover what is being installed, what it does or enables, and what the reader will have at the end of this guide.
 
-The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence count. Do not start with "This guide explains how to" — that is redundant given the title. Lead with the value: "Use this guide to install X so that Y."
+The Overview is the paragraph most likely to be surfaced verbatim by AI assistants. Make every sentence count. Do not start with "This guide explains how to"; that is redundant given the title. Lead with the value: "Use this guide to install X so that Y."
 
 Examples of good overview sentences:
 
@@ -128,19 +128,19 @@ Examples of good overview sentences:
 
 ## Before you begin section
 
-List everything the reader must have in place before starting. Each item must be independently verifiable — the reader must be able to confirm they have it without starting the procedure.
+List everything the reader must have in place before starting. Each item must be independently verifiable. The reader must be able to confirm they have it without starting the procedure.
 
 For installation guides, always include:
 
-- Operating system and version — include the command the reader runs to verify it.
-- Any software that must be installed first — with a link to its installation instructions.
-- Any credentials or keys — with a link to where to obtain them. Note if the credential is displayed only once.
-- Privilege requirements — for example, `sudo` access or root.
-- Network requirements — any ports, endpoints, or outbound access the installation requires.
+- Operating system and version: include the command the reader runs to verify it.
+- Any software that must be installed first, with a link to its installation instructions.
+- Any credentials or keys, with a link to where to obtain them. Note if the credential is displayed only once.
+- Privilege requirements, for example, `sudo` access or root.
+- Network requirements: any ports, endpoints, or outbound access the installation requires.
 
-AI systems use this section to answer "what do I need before I install X?" — be specific.
+AI systems use this section to answer "what do I need before I install X?" Be specific.
 
-- Good: "A data plane key from NGINX One Console. See [Create a data plane key](link). Store the key securely — it is displayed only once."
+- Good: "A data plane key from NGINX One Console. See [Create a data plane key](link). Store the key securely. It is displayed only once."
 - Bad: "Access to NGINX One."
 
 If there are more than five prerequisites, group them by type:
@@ -186,7 +186,7 @@ Optionally, open a task section with one sentence stating the purpose of the tas
 ### Code block rules
 
 - Include the language tag on every fenced code block: `sh`, `yaml`, `json`, and so on.
-- Use a consistent placeholder format: `YOUR_DATA_PLANE_KEY_HERE`, not `<KEY>` or `$KEY`.
+- Use a consistent placeholder format: `<YOUR_DATA_PLANE_KEY_HERE>`, not `YOUR_DATA_PLANE_KEY_HERE` or `$KEY`.
 - If a command produces output the reader must verify, show a truncated sample of that output immediately after the code block.
 
 ---
@@ -199,7 +199,7 @@ A good verification section includes:
 
 - A command that produces readable output confirming the installed version or running state.
 - A sample of the expected output so the reader can compare.
-- (Optional) A secondary check — for example, confirming the instance appears in a management console.
+- (Optional) A secondary check, for example, confirming the instance appears in a management console.
 
 Without a verification section, readers must guess whether the installation succeeded. This increases support volume and reduces trust in the documentation.
 
@@ -211,7 +211,7 @@ Include this section when two or more common failure modes exist.
 
 Use a consistent format for each issue:
 
-- **Symptom**: What the reader observes. Copy the exact error message string if one exists — this makes the entry discoverable by search engines and AI assistants when users paste the error message into a query.
+- **Symptom**: What the reader observes. Copy the exact error message string if one exists. This makes the entry discoverable by search engines and AI assistants when users paste the error message into a query.
 - **Cause**: Why it happens, in one sentence.
 - **Fix**: What to do, written as imperative steps or a command.
 
@@ -276,4 +276,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

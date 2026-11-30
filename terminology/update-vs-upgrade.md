@@ -33,8 +33,8 @@ Use "update" when moving between minor versions. Use "upgrade" when moving betwe
 ## Notes
 
 The distinction:
-- **Update** — moving from one minor version to another within the same major version. For example, BIG-IP 13.1 to 13.2.
-- **Upgrade** — moving from one major version to another. For example, BIG-IP 13.x to 14.0.
+- **Update**: moving from one minor version to another within the same major version. For example, BIG-IP 13.1 to 13.2.
+- **Upgrade**: moving from one major version to another. For example, BIG-IP 13.x to 14.0.
 
 This distinction is F5-specific and matters for support and licensing reasons. Use the correct term so users understand the scope of the change they're making.
 

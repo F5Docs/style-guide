@@ -17,11 +17,11 @@ weight: 100
 
 > This template includes writing instructions and boilerplate text that you can customize, use as-is, or completely replace with your own text. This text is indicated in {curly brackets}. Make sure you replace the placeholders with your own text.
 
-{Optional introduction — one to two sentences that state which product or component this page covers and what the reader can verify here. Lead with the subject. Do not start with "This page describes". Skip this paragraph if the title is self-explanatory.}
+{Optional introduction: one to two sentences that state which product or component this page covers and what the reader can verify here. Lead with the subject. Do not start with "This page describes". Skip this paragraph if the title is self-explanatory.}
 
 ## Overview
 
-{State what product or component these specifications cover. Write two to four sentences covering: what the specifications apply to, what the reader can verify or confirm using this page, and any scope limits such as version range or deployment type. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence independently meaningful.}
+{State what product or component these specifications cover. Write two to four sentences covering: what the specifications apply to, what the reader can verify or confirm using this page, and any scope limits such as version range or deployment type. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants: make every sentence independently meaningful.}
 
 ---
 
@@ -31,7 +31,7 @@ weight: 100
 
 {The diagram must show the major components of the product or system, the relationships and data flows between them, and how the system connects to external dependencies such as integrations, data stores, or networks. Use numbered callouts for complex diagrams and provide a legend below the image.}
 
-![{Descriptive alt text: describe what the diagram shows and what it communicates — for example: "Architecture diagram of the {product} showing (1) the controller node, (2) connected worker nodes, and (3) the external API gateway." AI assistants index alt text. Screen readers read it aloud.}]({architecture-diagram-filename.png})
+![{Descriptive alt text: describe what the diagram shows and what it communicates, for example: "Architecture diagram of the {product} showing (1) the controller node, (2) connected worker nodes, and (3) the external API gateway." AI assistants index alt text. Screen readers read it aloud.}]({architecture-diagram-filename.png})
 
 {Optional: legend for diagrams with numbered callouts.}
 

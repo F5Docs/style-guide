@@ -37,9 +37,11 @@ The reader has to work backwards to understand what's being modified. Break them
 > The location setting for the BIG-IP configuration file
 
 Three words is the limit:
-- Two words: "configuration file" — fine
-- Three words: "system configuration file" — acceptable
-- Four or more words: "system configuration file location" — rewrite
+- Two words: "configuration file" (fine)
+- Three words: "system configuration file" (acceptable)
+- Four or more words: "system configuration file location" (rewrite)
+
+This limit doesn't apply to product names. A product name like "F5 BIG-IP Container Ingress Services" is a fixed proper noun, not a string of independent nouns modifying each other, so there's nothing to break up with a preposition. Use the exact name from [F5 product names](../terminology/f5-product-names.md) regardless of its word count.
 
 ## Related
 

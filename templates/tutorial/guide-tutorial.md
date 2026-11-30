@@ -8,7 +8,7 @@ For a sample, see `example-tutorial.md`.
 
 ## What is a tutorial?
 
-A tutorial is a learning-oriented guide that gives users hands-on experience with your product. It teaches a specific skill or set of skills through a practical, end-to-end activity — not just a description of what the product does. By completing a tutorial, the user gains understanding they can apply in their own work.
+A tutorial is a learning-oriented guide that gives users hands-on experience with your product. It teaches a specific skill or set of skills through a practical, end-to-end activity, not just a description of what the product does. By completing a tutorial, the user gains understanding they can apply in their own work.
 
 A tutorial assumes little to no prior knowledge of the product. It states all required tools, concepts, and configuration explicitly. Users who already know the product and need to complete a specific task should read a how-to guide instead.
 
@@ -38,11 +38,11 @@ A well-written tutorial:
 
 Before writing, identify:
 
-- **The skill the reader will gain.** A tutorial teaches one skill or a tightly related set of skills. State this as learning objectives in the Overview — specific, observable things the reader will be able to do after completing the tutorial. Write the learning objectives before planning the content so they guide what is in scope and what is not.
+- **The skill the reader will gain.** A tutorial teaches one skill or a tightly related set of skills. State this as learning objectives in the Overview: specific, observable things the reader will be able to do after completing the tutorial. Write the learning objectives before planning the content so they guide what is in scope and what is not.
 - **The audience.** Who is this tutorial for? What do they already know? What technical level do they have? A tutorial for senior database administrators looks very different from one for developers encountering your product for the first time.
 - **The scope.** A tutorial should take between 15 and 60 minutes to complete. If it takes longer, the scope is too wide. Split the tutorial or reduce the scope.
-- **The activity.** Tutorials are hands-on. Decide what the user will actually do — build something, configure something, run something — and plan the steps around that activity. The activity should demonstrate the skill in a realistic context.
-- **What the user will have at the end.** Every tutorial should end with a concrete, verifiable result — a working output the user can see, run, or inspect.
+- **The activity.** Tutorials are hands-on. Decide what the user will actually do (build something, configure something, run something) and plan the steps around that activity. The activity should demonstrate the skill in a realistic context.
+- **What the user will have at the end.** Every tutorial should end with a concrete, verifiable result: a working output the user can see, run, or inspect.
 
 ---
 
@@ -54,7 +54,7 @@ Before writing, identify:
 - **Re-test after every notable product release.** Tutorials become inaccurate after product changes. Re-test the entire tutorial whenever a significant release affects the feature it covers.
 - **Keep scope tight.** Aim for a maximum of seven primary steps per task section. If the tutorial requires more, split it into multiple task sections or multiple tutorials.
 - **Explain why, not just what.** Unlike how-to guides, tutorials should briefly explain why each significant step is taken. This is what turns a procedure into a learning experience.
-- **Make code samples complete and self-contained.** Every code sample must include all required import or using statements and inline comments that explain what the code does. Readers will copy and paste these samples — they must work without modification.
+- **Make code samples complete and self-contained.** Every code sample must include all required import or using statements and inline comments that explain what the code does. Readers will copy and paste these samples. They must work without modification.
 - **Minimise links within the tutorial.** Keep readers on a single page. Provide links to background reading and next steps at the end of the tutorial, not inline.
 - **One idea per sentence.** Split long compound sentences so each sentence makes one point.
   - Bad: "Open the config file, which is located at /etc/app/config.yml, and add your API key, which you can find in the console."
@@ -64,7 +64,7 @@ Before writing, identify:
 - **Avoid implicit pronouns.** Replace "it", "this", and "they" with the actual noun.
   - Bad: "Run it to apply the configuration."
   - Good: "Run NGINX Agent to apply the configuration."
-- **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `ALL_CAPS_PLACEHOLDERS` for values the reader must supply — for example, `YOUR_API_KEY_HERE`.
+- **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `<ALL_CAPS_PLACEHOLDERS>` for values the reader must supply, for example, `<YOUR_API_KEY_HERE>`.
 - **Use parallel structure in lists.** Learning objectives, summary points, and prerequisite lists must all follow the same grammatical pattern. Learning objectives always start with a verb: "Configure...", "Build...", "Connect...".
 - **Mark optional content explicitly.** Use "(Optional)" at the start of any step, section, or field that not every reader will need.
 
@@ -79,8 +79,8 @@ Before writing, identify:
 | At least one task section | Required |
 | Summary | Required |
 | Next steps | Required |
-| Background | Optional — include when context genuinely aids understanding before the reader starts |
-| Additional task sections | Optional — add when the tutorial covers distinct phases |
+| Background | Optional: include when context genuinely aids understanding before the reader starts |
+| Additional task sections | Optional: add when the tutorial covers distinct phases |
 
 ---
 
@@ -99,7 +99,7 @@ Each respository has a set of required metadata fields that must be included in 
 - Good: "Build a pour-over coffee setup"
 - Bad: "How to build a pour-over coffee setup" or "Building a pour-over coffee setup"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/tutorials/brew-pour-over-coffee-with-a-burr-grinder/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/tutorials/brew-pour-over-coffee-with-a-burr-grinder/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this tutorial. Include the product name, the skill being taught, and common alternative phrasings such as "learn", "tutorial", "beginner", or "step by step".
 
@@ -121,7 +121,7 @@ The Overview has three parts: a learning objectives list, an audience and assume
 
 **Audience and assumed knowledge**: State who the tutorial is intended for and list two to three concepts the reader is expected to understand before starting. Link each concept to the relevant background documentation.
 
-**Learning objectives**: List two to five specific, observable skills the reader will be able to demonstrate after completing the tutorial. Each objective must start with an action verb: "Configure", "Build", "Connect", "Identify", "Deploy". Do not use vague verbs like "understand" or "learn about" — these cannot be observed or verified.
+**Learning objectives**: List two to five specific, observable skills the reader will be able to demonstrate after completing the tutorial. Each objective must start with an action verb: "Configure", "Build", "Connect", "Identify", "Deploy". Do not use vague verbs like "understand" or "learn about." These cannot be observed or verified.
 
 - Good: "By the end of this tutorial, you will be able to calibrate a burr grinder for medium-coarse extraction."
 - Bad: "By the end of this tutorial, you will understand coffee grinding."
@@ -132,7 +132,7 @@ Write the learning objectives before planning the tutorial content. They define 
 
 ## Background section
 
-This section is optional. Include it only when context genuinely helps the reader before they start — for example, when the tutorial involves a concept or project structure that would be confusing without explanation.
+This section is optional. Include it only when context genuinely helps the reader before they start, for example, when the tutorial involves a concept or project structure that would be confusing without explanation.
 
 Do not use this section to promote the product or repeat content from the Overview. Keep it to two to four sentences or a short list. If the background material is substantial, link to a standalone concept topic instead and keep this section brief.
 
@@ -140,11 +140,11 @@ Do not use this section to promote the product or repeat content from the Overvi
 
 ## Before you begin section
 
-List everything the reader must have in place before starting. Each item must be independently verifiable — the reader must be able to confirm they have it without beginning the tutorial.
+List everything the reader must have in place before starting. Each item must be independently verifiable. The reader must be able to confirm they have it without beginning the tutorial.
 
 By stating requirements upfront, you prevent users from getting halfway through and discovering they need to stop and set something up.
 
-AI systems use this section to answer "what do I need before I do X?" — be specific.
+AI systems use this section to answer "what do I need before I do X?" Be specific.
 
 - Good: "A burr grinder set to a medium-coarse setting. See [Calibrate a burr grinder](link)."
 - Bad: "A coffee grinder."
@@ -155,7 +155,7 @@ AI systems use this section to answer "what do I need before I do X?" — be spe
 
 Name each task section after what the reader does, using a bare infinitive verb phrase: "Grind the coffee", not "Grinding the coffee" or "How to grind the coffee". The bare infinitive is easier to translate and clearer to scan.
 
-Add a separate H2 task section when the tutorial covers distinct phases — for example, "Prepare the equipment", then "Brew the coffee", then "Evaluate the result".
+Add a separate H2 task section when the tutorial covers distinct phases, for example, "Prepare the equipment", then "Brew the coffee", then "Evaluate the result".
 
 ### Writing individual steps
 
@@ -164,7 +164,7 @@ Add a separate H2 task section when the tutorial covers distinct phases — for 
 - Include one action per step.
 - Orient the user before the action. If the user needs to open a file or navigate to a screen, state that first.
 - After each code block or command, add one sentence describing what it does or what the reader should observe.
-- After significant steps, briefly explain *why* the step is done — this is what distinguishes a tutorial from a how-to guide.
+- After significant steps, briefly explain *why* the step is done. This is what distinguishes a tutorial from a how-to guide.
 - Provide sample output where it helps the reader validate the step.
 - Use plain language. Define any technical term next to where you first use it.
 - For code samples, always include any required import or using statements and inline comments explaining what the code does.
@@ -172,14 +172,14 @@ Add a separate H2 task section when the tutorial covers distinct phases — for 
 ### Code block rules
 
 - Include the language tag on every fenced code block: `sh`, `yaml`, `json`, and so on.
-- Use a consistent placeholder format: `YOUR_API_KEY_HERE`, not `<API_KEY>` or `$API_KEY`.
+- Use a consistent placeholder format: `<YOUR_API_KEY_HERE>`, not `YOUR_API_KEY_HERE` or `$API_KEY`.
 - If a command produces output the reader must verify, show a truncated sample of that output immediately after the code block.
 
 ---
 
 ## Summary section
 
-This section is required. Restate what the reader learned — but do not copy the learning objectives from the Overview word for word. Instead, describe the specific things they did and what those actions demonstrated or produced.
+This section is required. Restate what the reader learned, but do not copy the learning objectives from the Overview word for word. Instead, describe the specific things they did and what those actions demonstrated or produced.
 
 - Good: "You calibrated a burr grinder to a medium-coarse setting, brewed a 250 ml pour-over, and adjusted the grind based on the extraction time."
 - Bad: "You learned how to make pour-over coffee."
@@ -190,7 +190,7 @@ A specific, concrete summary reinforces learning and motivates readers to contin
 
 ## Next steps section
 
-This section is required. Link to two to four logical next steps — other tutorials, how-to guides, or reference articles that build on what the reader just learned.
+This section is required. Link to two to four logical next steps: other tutorials, how-to guides, or reference articles that build on what the reader just learned.
 
 Write one sentence after each link describing what it covers and how it relates to the current tutorial. This helps readers choose their next step and helps AI systems build knowledge graphs between documents.
 
@@ -233,4 +233,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

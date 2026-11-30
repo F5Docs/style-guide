@@ -42,7 +42,7 @@ Before writing, identify:
 
 - The main use case this guide addresses.
 - The different real-world scenarios a user might encounter while completing the task. Map out the "if this, then that" branches.
-- The surest and safest way to complete the task. Do not document multiple ways to achieve the same goal — choose the most common or recommended method and document only that one. Presenting options forces users to think through trade-offs. Save them that effort.
+- The surest and safest way to complete the task. Do not document multiple ways to achieve the same goal. Choose the most common or recommended method and document only that one. Presenting options forces users to think through trade-offs. Save them that effort.
 - The error scenarios a user might encounter and their solutions.
 
 ---
@@ -67,7 +67,7 @@ Before writing, identify:
   - Bad: "Reload it to apply the changes."
   - Good: "Reload NGINX to apply the changes."
 - **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `<ALL_CAPS_PLACEHOLDERS>`  for values the reader must supply (for example, `<YOUR_JWT> or `<DATA_PLANE_KEY>`). Provide an accompanying text indicating that the reader must replace the placeholder with their own value.
-- **Use parallel structure in lists.** Every bullet or numbered step should follow the same grammatical pattern — all start with a verb, or all are noun phrases.
+- **Use parallel structure in lists.** Every bullet or numbered step should follow the same grammatical pattern: all start with a verb, or all are noun phrases.
 - **Mark optional content explicitly.** Use "(Optional)" at the start of any step, section, or field that not every reader will need.
 
 ---
@@ -80,8 +80,8 @@ Before writing, identify:
 | Before you begin | Required |
 | At least one task section | Required |
 | References | Required |
-| Troubleshooting | Conditional — include when two or more common failure modes exist |
-| Additional task sections | Optional — add when the guide covers distinct phases or variants |
+| Troubleshooting | Conditional: include when two or more common failure modes exist |
+| Additional task sections | Optional: add when the guide covers distinct phases or variants |
 
 ---
 
@@ -95,12 +95,12 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Ask your team lead or the technical writers if you are unsure which name to use. You can also check the name of an existing document for the same product.
 
-**title**: Use an imperative verb phrase — the same verb form you would use to tell someone what to do. Keep it under 60 characters so it fits cleanly in navigation menus and search results.
+**title**: Use an imperative verb phrase, the same verb form you would use to tell someone what to do. Keep it under 60 characters so it fits cleanly in navigation menus and search results.
 
 - Good: "Connect NGINX Plus container images"
 - Bad: "How to connect NGINX Plus container images" or "Connecting NGINX Plus container images"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/how-to/prepare-pour-over-coffee/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/how-to/prepare-pour-over-coffee/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this guide. Include product names, feature names, CLI commands, file paths, and common misspellings or alternative phrasings.
 
@@ -118,7 +118,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 Write two to four sentences. Cover what this guide does, why the reader would do it, and any important scope or constraint.
 
-The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence count. Do not start with "This guide explains how to" because that is redundant given the title. Lead with the value instead: "Use this guide to configure X so that Y."
+The Overview is the paragraph most likely to be surfaced verbatim by AI assistants. Make every sentence count. Do not start with "This guide explains how to" because that is redundant given the title. Lead with the value instead: "Use this guide to configure X so that Y."
 
 Examples of good overview sentences:
 
@@ -129,11 +129,11 @@ Examples of good overview sentences:
 
 ## Before you begin section
 
-List everything the reader must have in place before starting. Each item must be independently verifiable — the reader must be able to confirm they have it without starting the procedure.
+List everything the reader must have in place before starting. Each item must be independently verifiable. The reader must be able to confirm they have it without starting the procedure.
 
 By stating requirements upfront, you prevent users from getting halfway through and discovering they need to read other documentation before continuing.
 
-AI systems use this section to answer the question "what do I need before I do X?" — be specific.
+AI systems use this section to answer the question "what do I need before I do X?" Be specific.
 
 - Good: "A data plane key from NGINX One. See [Create a data plane key](link)."
 - Bad: "Access to NGINX One."
@@ -150,7 +150,7 @@ You can also use this section to redirect users who are in the wrong place. For 
 
 ## Task sections
 
-Name each task section after what the reader does, not what the system does. Use a bare infinitive verb phrase — "Connect to the instance", not "Connecting to the instance" or "How to connect to the instance". The bare infinitive is easier to translate and clearer to scan.
+Name each task section after what the reader does, not what the system does. Use a bare infinitive verb phrase, such as "Connect to the instance," not "Connecting to the instance" or "How to connect to the instance." The bare infinitive is easier to translate and clearer to scan.
 
 Add a separate H2 task section when:
 
@@ -167,7 +167,7 @@ Optionally, open a task section with one sentence stating the purpose of the tas
 - Include one action per step.
 - Orient the user before the action. If the user needs to open a file or navigate to a screen to complete the step, state that first.
 - After each code block or command, add one sentence describing what it does or what the reader should observe. This outcome sentence is the part AI assistants are most likely to surface when answering follow-up questions.
-- Provide sample output where it helps the user validate they completed the step correctly — for example, after a CLI command that returns a status message.
+- Provide sample output where it helps the user validate they completed the step correctly, for example, after a CLI command that returns a status message.
 - Use plain language. Define any technical term next to where you first use it.
 
 ### Code block rules
@@ -184,7 +184,7 @@ Include this section when two or more common failure modes exist for the tasks i
 
 Use a consistent format for each issue:
 
-- **Symptom**: What the reader observes — copy the exact error message string if one exists, so it is indexable by AI and search.
+- **Symptom**: What the reader observes. Copy the exact error message string if one exists, so it is indexable by AI and search.
 - **Cause**: Why it happens, in one sentence.
 - **Fix**: What to do, written as imperative steps or a command.
 
@@ -242,4 +242,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
