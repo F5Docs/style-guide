@@ -36,7 +36,7 @@ Write times with a space before a.m. or p.m., lowercase, with periods. Always in
 | 10 a.m. PT | 10:00 AM |
 | 2 p.m. PT | 2:00 p.m. PT |
 
-Omit ":00" for on-the-hour times. Use noon or midnight instead of 12 p.m. or 12 a.m. -- readers routinely misread which is which.
+Omit ":00" for on-the-hour times. Use noon or midnight instead of 12 p.m. or 12 a.m. Readers routinely misread which is which.
 
 Spell out the timezone on first use, then use the abbreviation: Pacific Time (PT), Eastern Time (ET).
 

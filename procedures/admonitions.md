@@ -39,7 +39,7 @@ Use admonitions sparingly. Every note or warning you add trains readers to skip 
 
 > **Warning:** Restarting the service drops all active connections.
 > Use reload instead to apply configuration changes without downtime.
-> (Leads with the risk instead of the command -- see Warning and
+> (Leads with the risk instead of the command; see Warning and
 > Caution structure below.)
 
 ## Notes
@@ -56,7 +56,7 @@ Do not use admonitions as a substitute for clear writing. If the information is 
 
 ### Warning and Caution structure
 
-Start Warning and Caution text with the command or the triggering condition, not with the risk. State what to do -- or what to watch for -- first, then explain the consequence. A reader who only reads the first sentence should still know what action to take.
+Start Warning and Caution text with the command or the triggering condition, not with the risk. State what to do, or what to watch for, first, then explain the consequence. A reader who only reads the first sentence should still know what action to take.
 
 - Do: Use reload, not restart, to apply configuration changes. Restarting the service drops all active connections.
 - Don't: Restarting the service drops all active connections. Use reload instead to apply configuration changes without downtime.

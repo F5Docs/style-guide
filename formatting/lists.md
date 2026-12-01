@@ -12,16 +12,16 @@ last-reviewed: 2026-11-30
 
 ## Guidance
 
-Use numbered lists for sequential steps. Use bulleted lists for non-sequential items. Use parallel structure within any list -- all items should follow the same grammatical pattern.
+Use numbered lists for sequential steps. Use bulleted lists for non-sequential items. Use parallel structure within any list: all items should follow the same grammatical pattern.
 
 ## Examples
 
-**Do (numbered -- sequential):**
+**Do (numbered, sequential):**
 > 1. Select **Local Traffic** > **Virtual Servers**.
 > 2. Select **Create**.
 > 3. Enter a name for the virtual server.
 
-**Do (bulleted -- non-sequential):**
+**Do (bulleted, non-sequential):**
 > Before you begin, verify that you have the following:
 > - A valid license
 > - At least one pool configured
@@ -34,7 +34,7 @@ Use numbered lists for sequential steps. Use bulleted lists for non-sequential i
 
 ## Notes
 
-Start each bulleted item with the same part of speech -- either all nouns, all verbs, or all phrases. Don't mix.
+Start each bulleted item with the same part of speech: either all nouns, all verbs, or all phrases. Don't mix.
 
 Start each numbered step with an imperative verb: "Select," "Enter," "Configure."
 
