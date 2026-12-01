@@ -12,7 +12,7 @@ last-reviewed: 2026-05-12
 
 ## Guidance
 
-Write error messages as complete strings with placeholders, not as concatenated fragments. Fragmented strings may render incorrectly when translated because the target language may require a different word order. When a placeholder is the subject of the sentence, use a colon instead of a linking verb ("is," "are," "was"). The noun substituted for the placeholder may require different verb agreement in the target language, and neither human translators nor AI translation models can determine the correct form without knowing the substituted value. Enclose placeholder values in quotes when they represent a name or identifier.
+Write error messages as complete strings with placeholders, not as concatenated fragments. A placeholder sits inside a single string literal, so a translator sees the whole sentence at once and can reorder it as the target language requires. Concatenating a variable between separate string literals breaks the sentence into fragments that a translator sees in isolation, with no way to reorder them relative to each other. When a placeholder is the subject of the sentence, use a colon instead of a linking verb ("is," "are," "was"). The noun substituted for the placeholder may require different verb agreement in the target language, and neither human translators nor AI translation models can determine the correct form without knowing the substituted value. Enclose placeholder values in quotes when they represent a name or identifier.
 
 ## Examples
 
@@ -41,17 +41,19 @@ Write error messages as complete strings with placeholders, not as concatenated 
 
 ### Concatenation
 **Don't:**
-> `"could not connect to " + server_name + ": " + error_message`
+> `"could not connect to \"" + server_name + "\": " + error_message`
 
 > `"upstream " + name + " not found"`
 
 ## Notes
 
 ### Use placeholders, not concatenation
-Build error strings as a single complete string with placeholders, not by joining fragments at runtime. Concatenated strings render correctly in English but break in other languages where word order differs.
+Build error strings as a single complete string with placeholders, not by joining fragments at runtime. Both `%s` and a concatenated variable represent a value that's filled in later, but they aren't equivalent. `%s` lives inside one string literal, so the whole sentence stays together as a single translatable unit. Concatenation splits the sentence into separate string literals glued together at runtime, so each fragment gets translated in isolation with no visibility into the others.
 
-- Don't: `"could not connect to " + server_name`
-- Do: `"could not connect to \"%s\""`
+- Don't: `"connection to \"" + server_name + "\" timed out"`
+- Do: `"connection to \"%s\" timed out"`
+
+In the Don't example, `"connection to \""` and `"\" timed out"` are two separate strings in the source code. A translator extracting strings for localization sees only those two fragments, not the complete sentence, and can't move `server_name`'s position or reorder the fragments around it. In the Do example, `"connection to \"%s\" timed out"` is one string; a translator sees the full sentence and can restructure it as needed, including moving the placeholder elsewhere in the sentence.
 
 Once concatenation is in the codebase it is difficult to remove. Translators cannot reorder fragments to match target language word order.
 
