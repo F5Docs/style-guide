@@ -148,7 +148,6 @@ These acronyms are not widely understood and do need to be spelled out:
 | HA      | High Availability/Highly Available           |
 | HSM     | Hardware Security Module                     |
 | HSTS    | HTTP Strict Transport Security               |
-| IAM     | Identity and Access Management               |
 | ICMP    | Internet Control Message Protocol            |
 | IdP     | Identity Provider                            |
 | IETF    | Internet Engineering Task Force              |
@@ -192,7 +191,6 @@ These acronyms are not widely understood and do need to be spelled out:
 | RPM     | Red Hat Package Manager                      |
 | RTT     | Round Trip Time                              |
 | SaaS    | Software as a Service                        |
-| SAML    | Security Assertion Markup Language           |
 | SDN     | Software-Defined networking                  |
 | SD-WAN  | Software-Defined Wide Area Network           |
 | SecOps  | Security Operations                          |
