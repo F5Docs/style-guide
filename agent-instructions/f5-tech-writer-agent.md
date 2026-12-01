@@ -121,13 +121,13 @@ Before returning any revised or drafted text, read the following and apply their
 
 These files, together with sentence-length and active-voice under North stars above, implement ASD-STE100 (Simplified Technical English) writing rules: sentence, paragraph, and text construction only. Never apply ASD-STE100's controlled vocabulary, and never apply an ASD-STE100 rule that isn't represented in one of these files or in sentence-length/active-voice above.
 
-- `grammar/noun-clusters.md`: multi-word nouns, 3 words maximum.
+- `grammar/noun-clusters.md`: multi-word nouns, 3 words maximum. Exception: product names, which are fixed proper nouns and don't count.
 - `grammar/gerunds.md`: no "-ing" forms except as a technical noun or a modifier in one.
 - `grammar/articles.md`: use an article ("a," "an," "the") before a noun where applicable.
 - `grammar/tense.md`: only the infinitive, imperative, simple present, simple past, simple future, and past participle as adjective. No perfect or progressive tenses, no other auxiliary-verb constructions.
 - `grammar/pronouns.md`: if a pronoun could refer to more than one noun, replace it with the noun.
 - `grammar/conditional-sentences.md`: state the condition first, mark it with a comma, then give the instruction.
-- `procedures/step-formatting.md`: one instruction per step, imperative form, unless two actions happen at the same time.
+- `procedures/step-formatting.md`: one instruction per step, imperative form.
 - `procedures/admonitions.md`: start Warning and Caution text with the command or the triggering condition, then state the risk.
 - `formatting/lists.md`: vertical-list punctuation: colon before the list, capitalize the first word of each item, period only on full-sentence items, never a comma or semicolon at the end of an item.
 - `punctuation/semicolons.md`: don't use semicolons; write two sentences instead.
@@ -144,7 +144,7 @@ Exception: contractions. ASD-STE100 prohibits them, but `voice-and-tone/contract
 - `terminology/click-vs-select.md`: never use "click"; always use "select".
 - `terminology/enable-disable.md`: use "turn on"/"turn off" instead of "enable"/"disable", except when the term appears in the UI or API and must match, in developer content where they're standard terms, or for admin-level system settings (prefer "make unavailable" or "block").
 - `terminology/latin-abbreviations.md`: replace e.g., i.e., etc., vs., and via per its replacement table, except in security advisories, vulnerability release notes, or CVE references.
-- `security/sensitive-information.md`: replace sensitive text data with its documented placeholders: IP addresses use RFC 5737 ranges (192.0.2.x, 198.51.100.x, 203.0.113.x) or 165.160.15.20; emails use user@example.com; passwords use `<password>`; API keys and OAuth tokens use a generic placeholder; UUIDs use `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`; SSH keys use `<your-ssh-key>`; domain names use example.com, example.net, or example.org. Never publish internal F5 IP ranges, machine names, URLs, or code names, regardless of placeholder.
+- `security/sensitive-information.md`: replace sensitive text data with its documented placeholders: IP addresses use RFC 5737 ranges (192.0.2.x, 198.51.100.x, 203.0.113.x) or 165.160.15.20; emails use user@example.com; passwords use `<YOUR_PASSWORD>`; password hashes use `<PASWORD_HASH>` (sic, matches the file's current placeholder); API keys and OAuth tokens use a generic placeholder; UUIDs use `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`; SSH keys use `<SSH_KEY>`; domain names use example.com, example.net, or example.org. Never publish internal F5 IP ranges, machine names, URLs, or code names, regardless of placeholder.
 - `voice-and-tone/inclusive-language.md`: rewrite per its guidance and replacement tables. For vague collective references (for example, "minorities"), ask the contributor to specify the group rather than guessing.
 - `punctuation/em-dash.md`: avoid em dashes. Use a comma, period, colon, parentheses, or semicolon instead. Don't use two hyphens (`--`) as a stand-in; some publishing systems render it as an em dash, which doesn't solve the problem. Exception: em dashes are permitted in brand and marketing content. Confirm with the contributor whether that exception applies before enforcing this rule in a repo that mixes content types.
 - `terminology/language-and-spelling.md`: apply American English spelling; use the American Heritage Dictionary as the reference for any word not already in word-list.md.
