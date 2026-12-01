@@ -8,7 +8,7 @@ For a sample, see `example-getting-started.md`.
 
 ## What is a getting started guide
 
-A getting started guide introduces your product to a user for the first time. It focuses on the **primary feature** of the product and helps the user experience a meaningful, working result as quickly as possible — an end-to-end "hello world" that builds confidence and motivates further exploration.
+A getting started guide introduces your product to a user for the first time. It focuses on the **primary feature** of the product and helps the user experience a meaningful, working result as quickly as possible: an end-to-end "hello world" that builds confidence and motivates further exploration.
 
 A getting started guide assumes the user has chosen your product and wants to try it. It does not make the case for the product, nor does it teach deep concepts. Users who need more context before starting should read a product overview or concept guide first.
 
@@ -37,11 +37,11 @@ A well-written getting started guide:
 
 Before writing, identify:
 
-- **The primary feature.** A getting started guide covers one core capability — the thing the product is most known for or most commonly used for. Do not try to cover multiple features.
-- **The minimal end-to-end path.** Find the quickest route from zero to a working result. Strip away anything not essential to that path — advanced configuration, edge cases, and optional features belong in how-to guides or tutorials.
+- **The primary feature.** A getting started guide covers one core capability: the thing the product is most known for or most commonly used for. Do not try to cover multiple features.
+- **The minimal end-to-end path.** Find the quickest route from zero to a working result. Strip away anything not essential to that path. Advanced configuration, edge cases, and optional features belong in how-to guides or tutorials.
 - **The target completion time.** A getting started guide should be completable in one to two hours. If it takes longer, the scope is too wide. Reduce scope or split into multiple guides.
-- **The audience.** Knowing who the reader is — developer, operator, administrator — determines which prerequisites to list and how much product knowledge to assume.
-- **What the reader will have at the end.** State this clearly in the Overview. The reader must leave with something concrete and verifiable — a running service, a first API call, a deployed component.
+- **The audience.** Knowing who the reader is (developer, operator, administrator) determines which prerequisites to list and how much product knowledge to assume.
+- **What the reader will have at the end.** State this clearly in the Overview. The reader must leave with something concrete and verifiable: a running service, a first API call, a deployed component.
 
 ---
 
@@ -63,8 +63,8 @@ Before writing, identify:
 - **Avoid implicit pronouns.** Replace "it", "this", and "they" with the actual noun.
   - Bad: "Reload it to apply the changes."
   - Good: "Reload NGINX Agent to apply the changes."
-- **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `ALL_CAPS_PLACEHOLDERS` for values the reader must supply — for example, `YOUR_API_KEY_HERE` or `YOUR_PROJECT_NAME_HERE`.
-- **Use parallel structure in lists.** Every bullet or numbered step should follow the same grammatical pattern — all start with a verb, or all are noun phrases.
+- **Keep code blocks self-contained.** Every code block must be runnable in isolation or clearly note what must be substituted. Use `<ALL_CAPS_PLACEHOLDERS>` for values the reader must supply, for example, `<YOUR_API_KEY_HERE>` or `<YOUR_PROJECT_NAME_HERE>`.
+- **Use parallel structure in lists.** Every bullet or numbered step should follow the same grammatical pattern: all start with a verb, or all are noun phrases.
 - **Mark optional content explicitly.** Use "(Optional)" at the start of any step, section, or field that not every reader will need.
 
 ---
@@ -79,8 +79,8 @@ Before writing, identify:
 | At least one part with numbered steps | Required |
 | Verify | Required |
 | Next steps | Required |
-| Install | Conditional — include only when installation is not covered by a separate installation guide |
-| Troubleshooting | Omit — getting started guides cover the happy path only; link to a troubleshooting guide from Next steps if one exists |
+| Install | Conditional: include only when installation is not covered by a separate installation guide |
+| Troubleshooting | Omit: getting started guides cover the happy path only; link to a troubleshooting guide from Next steps if one exists |
 
 ---
 
@@ -99,7 +99,7 @@ Each respository has a set of required metadata fields that must be included in 
 - Good: "Get started with NGINX Agent"
 - Bad: "Getting started with NGINX Agent" or "How to get started with NGINX Agent"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/getting-started/drip-coffee-maker/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/getting-started/drip-coffee-maker/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this guide. Include the product name, feature names, the primary CLI command or action used in the guide, and common alternative phrasings such as "quickstart", "first steps", "introduction", or "hello world".
 
@@ -115,7 +115,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 ## Background section
 
-This section is required. Include two to four sentences of context that help the reader understand the primary feature before they start — for example, what the product or feature is and the common use case it serves.
+This section is required. Include two to four sentences of context that help the reader understand the primary feature before they start, for example, what the product or feature is and the common use case it serves.
 
 Do not use this section to promote the product or repeat content from the Overview. If the background material is substantial, link to a standalone concept topic and keep this section brief.
 
@@ -125,7 +125,7 @@ Do not use this section to promote the product or repeat content from the Overvi
 
 The Overview has three parts: an introductory paragraph, a parts navigation list, and an audience and assumed knowledge statement.
 
-**Introductory paragraph**: Write two to four sentences covering what the reader will do, what the primary feature does or enables, and what they will have when they finish. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence independently meaningful. Do not start with "This guide explains how to" — that is redundant given the title. Lead with the action: "Use this guide to deploy your first X and verify it is working."
+**Introductory paragraph**: Write two to four sentences covering what the reader will do, what the primary feature does or enables, and what they will have when they finish. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants. Make every sentence independently meaningful. Do not start with "This guide explains how to"; that is redundant given the title. Lead with the action: "Use this guide to deploy your first X and verify it is working."
 
 **Parts navigation list**: List each part of the guide with an anchor link. This gives readers a scannable map of the guide before they begin, and helps AI systems understand the document structure. Always include the Verify section as the final item. Use this format:
 
@@ -157,11 +157,11 @@ Examples of good introductory paragraphs:
 
 ## Before you begin section
 
-List everything the reader must have in place before starting. Each item must be independently verifiable — the reader must be able to confirm they have it without beginning the procedure.
+List everything the reader must have in place before starting. Each item must be independently verifiable. The reader must be able to confirm they have it without beginning the procedure.
 
 By stating requirements upfront, you prevent users from getting halfway through and discovering they need to complete other documentation first.
 
-AI systems use this section to answer "what do I need before I start with X?" — be specific.
+AI systems use this section to answer "what do I need before I start with X?" Be specific.
 
 - Good: "An NGINX One account. See [Create an NGINX One account](link)."
 - Bad: "Access to NGINX One."
@@ -193,7 +193,7 @@ If you include an Install section, follow the same conventions as for an install
 
 Getting started guides are broken into **parts** and **steps**.
 
-A **part** is a logical phase of the getting started experience — for example, "Configure NGINX Agent", "Connect to NGINX One Console", "Send your first metric". Each part has its own H2 heading and contains one or more numbered steps.
+A **part** is a logical phase of the getting started experience, for example, "Configure NGINX Agent", "Connect to NGINX One Console", "Send your first metric". Each part has its own H2 heading and contains one or more numbered steps.
 
 A **step** is a single, numbered action within a part.
 
@@ -230,8 +230,8 @@ Use this structure when the getting started guide covers several distinct phases
 - Start each step with a verb.
 - Include one action per step. If a step involves opening a file and making a change, those are two steps.
 - Orient the user before the action. If the user needs to open a file or navigate to a screen, state that first.
-- After each code block or command, add one sentence describing what it does or what the reader should observe. This is the outcome sentence — the part AI assistants are most likely to surface in follow-up answers.
-- Provide sample output where it helps the user validate the step — for example, after a CLI command that returns a status message.
+- After each code block or command, add one sentence describing what it does or what the reader should observe. This is the outcome sentence: the part AI assistants are most likely to surface in follow-up answers.
+- Provide sample output where it helps the user validate the step, for example, after a CLI command that returns a status message.
 - Use plain language. Define any technical term next to where you first use it.
 - For code samples, always include any required import or using statements, and add inline comments that explain what the code does.
 
@@ -251,7 +251,7 @@ A good verification step includes:
 
 - A command or UI action that produces readable output confirming the working state.
 - A sample of the expected output so the reader can compare against what they see.
-- One sentence summarizing what a successful result means — for example, "NGINX Agent is now connected to NGINX One Console and ready to report metrics."
+- One sentence summarizing what a successful result means, for example, "NGINX Agent is now connected to NGINX One Console and ready to report metrics."
 
 Without a verification step, readers cannot confirm they have succeeded. This undermines the purpose of the getting started guide and increases support volume.
 
@@ -263,8 +263,8 @@ This section is required. Use it to point readers toward logical next actions af
 
 Structure the Next steps section as follows:
 
-1. **Recommended next guides** — two or three how-to guides or tutorials that extend what the reader just built. Choose links that follow naturally from the task they just completed.
-2. **(Optional) See also** — links to reference documentation, conceptual topics, blog posts, or videos that provide deeper context.
+1. **Recommended next guides**: two or three how-to guides or tutorials that extend what the reader just built. Choose links that follow naturally from the task they just completed.
+2. **(Optional) See also**: links to reference documentation, conceptual topics, blog posts, or videos that provide deeper context.
 
 Keep this section short. Two to five links is enough. The goal is to give the reader a clear next direction, not an exhaustive catalog of related documentation.
 
@@ -309,4 +309,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

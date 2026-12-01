@@ -36,7 +36,7 @@ Anthropomorphic words to avoid when describing products:
 - wants, thinks, believes, feels
 - walks you through (use "guides you through")
 
-"A wizard guides you through the steps" is acceptable — guides is a functional description of what the wizard does, not a human quality. "A wizard walks you through the steps" is not — walking is a human action.
+"A wizard guides you through the steps" is acceptable: guides is a functional description of what the wizard does, not a human quality. "A wizard walks you through the steps" is not acceptable, because walking is a human action.
 
 Avoid system-centric language that implies the product is doing the user a favor:
 - Don't: NGINX Plus allows you to configure rate limiting.

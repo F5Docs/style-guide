@@ -54,7 +54,7 @@ Before you begin, ensure you have:
 
 ---
 
-## {Second task name — if needed}
+## {Second task name (if needed)}
 
 1. {Step.}
 

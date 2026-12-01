@@ -57,7 +57,7 @@ Choose the shorter, more common word:
 - Use `example.com`, `example.net`, or `example.org` for domain names per RFC 2606
 
 ### Machine translation
-Shorter sentences translate more accurately. Avoid idioms, passive voice, and ambiguous pronoun references — these are common machine translation failure points.
+Shorter sentences translate more accurately. Avoid idioms, passive voice, and ambiguous pronoun references. These are common machine translation failure points.
 
 ## Related
 

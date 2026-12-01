@@ -30,16 +30,16 @@ Start every paragraph with a topic sentence that states what the paragraph is ab
 > algorithm. This distribution happens as part of the reverse proxy
 > configuration, which is a core feature of NGINX Plus. This helps
 > prevent any single server from becoming overloaded.
-> (No topic sentence -- the reader has to piece the subject together
+> (No topic sentence; the reader has to piece the subject together
 > from three different sentences.)
 
 ## Notes
 
 The topic sentence is the most important sentence in the paragraph. If a reader read only the topic sentences of a document, they should get an accurate outline of its content.
 
-Key words are the repeated nouns and phrases that tie a paragraph together -- reusing "NGINX Plus," "health check," or "server" across sentences signals to the reader that you're still developing the same idea. Don't swap in a synonym partway through a paragraph to avoid repetition; the repetition is what makes the connection visible. See [Word list](../terminology/word-list.md) for approved terminology to reuse consistently.
+Key words are the repeated nouns and phrases that tie a paragraph together. Reusing "NGINX Plus," "health check," or "server" across sentences signals to the reader that you're still developing the same idea. Don't swap in a synonym partway through a paragraph to avoid repetition; the repetition is what makes the connection visible. See [Word list](../terminology/word-list.md) for approved terminology to reuse consistently.
 
-Connecting words ("and," "but," "then," "thus") and connecting phrases ("as a result," "at the same time") work like traffic signs -- they tell the reader whether the next sentence adds new information, contradicts what came before, or follows as a consequence.
+Connecting words ("and," "but," "then," "thus") and connecting phrases ("as a result," "at the same time") work like traffic signs: they tell the reader whether the next sentence adds new information, contradicts what came before, or follows as a consequence.
 
 If a paragraph covers more than one topic, split it at the point where the topic changes, even if both halves are short. See [Sentence length](sentence-length.md) for the six-sentence paragraph limit this works alongside.
 

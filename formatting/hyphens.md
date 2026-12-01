@@ -42,7 +42,7 @@ Common hyphenated compounds in F5 documentation:
 | server-side | server side |
 | real-time (adjective) | real time (noun) |
 | command-line (adjective) | command line (noun) |
-| comma-separated | — (always hyphenated) |
+| comma-separated | N/A (always hyphenated) |
 | rate-limiting (adjective) | rate limiting (noun) |
 
 Do not hyphenate product names in compound constructions. Recast the sentence instead:
@@ -54,9 +54,7 @@ Do not use hyphens with prefixes unless the result is ambiguous or the base word
 - non-secure
 - pre-logon
 
-Use an en dash (–) not a hyphen for ranges in titles and tables when available. Use "through" in prose:
-- Table: 10–15
-- Prose: 10 through 15
+For ranges, use a hyphen in titles and tables, and "through" in prose. See [Numbers](numbers.md) for the full rule and examples.
 
 ## Related
 

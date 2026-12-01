@@ -28,7 +28,7 @@ Write in active voice. The subject performs the action. Passive voice obscures w
 
 ## Notes
 
-Passive voice is occasionally appropriate — for example, when the actor is unknown or irrelevant: "The configuration file is generated during installation." Use judgment, but default to active.
+Passive voice is occasionally appropriate, for example, when the actor is unknown or irrelevant: "The configuration file is generated during installation." Use judgment, but default to active.
 
 Avoid weak, system-centric verbs that imply passive agency: allows, lets, enables, makes. Write from the user's perspective instead.
 

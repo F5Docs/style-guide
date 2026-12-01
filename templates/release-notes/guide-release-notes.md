@@ -10,7 +10,7 @@ For a sample, see `example-release-notes.md`.
 
 Release notes communicate new features, changes to existing behavior, resolved issues, and known issues to the people who use your product. They are published at the same time as each product release.
 
-Release notes are written for a mixed audience of technical and non-technical stakeholders — including customers, support teams, sales, and marketing. Every entry must be understandable to someone who is not a developer and who was not involved in building the change.
+Release notes are written for a mixed audience of technical and non-technical stakeholders, including customers, support teams, sales, and marketing. Every entry must be understandable to someone who is not a developer and who was not involved in building the change.
 
 Release notes are often confused with changelogs. The table below shows the key differences.
 
@@ -18,7 +18,7 @@ Release notes are often confused with changelogs. The table below shows the key 
 |---|---|---|
 | **Audience** | Customers and non-technical stakeholders | Developers and engineering teams |
 | **Language** | Plain language; explains what changed and why it matters | Technical language; describes code changes and their scope |
-| **Content** | New features, behavior changes, resolved issues, security updates — with links to full documentation | Commit messages, merge request references, issue numbers, contributor names |
+| **Content** | New features, behavior changes, resolved issues, security updates, with links to full documentation | Commit messages, merge request references, issue numbers, contributor names |
 | **Effort** | Requires research to understand user impact and benefit | Light effort; derived from commit messages and version control |
 | **Written by** | Technical writer or product manager | Software developer |
 
@@ -41,9 +41,9 @@ Well-written release notes:
 Before writing, identify:
 
 - **The release version and date.** Use semantic versioning (MAJOR.MINOR.PATCH, for example `2.16.0`). The date should be the public release date in `Month Day, Year` format.
-- **What changed.** Work with the engineering and product teams to get a complete list of features, behavior changes, resolved issues, and security updates in the release. Do not rely on commit messages alone — they are written for developers, not customers.
+- **What changed.** Work with the engineering and product teams to get a complete list of features, behavior changes, resolved issues, and security updates in the release. Do not rely on commit messages alone. They are written for developers, not customers.
 - **What matters to the user.** For each change, ask: "Why does this matter to a customer? What can they now do that they could not do before, or what problem does this fix for them?" If a change has no user-facing impact, it does not belong in release notes.
-- **Whether an upgrade guide is needed.** If the release requires users to take action before or during upgrading — such as backing up data, running a migration script, or changing configuration — include an upgrade guide section. A missing upgrade notice is one of the most damaging omissions in release notes.
+- **Whether an upgrade guide is needed.** If the release requires users to take action before or during upgrading (such as backing up data, running a migration script, or changing configuration), include an upgrade guide section. A missing upgrade notice is one of the most damaging omissions in release notes.
 - **Which sections apply to this release.** Not every release has new features, behavior changes, and security updates. Include only the sections that apply. Omit empty sections entirely.
 
 ---
@@ -56,7 +56,7 @@ Before writing, identify:
   - Resolved issue: "Fixed an issue where the dashboard failed to load when more than 50 instances were connected."
 - **Write in the second person.** Address the reader as "you". For example: "You can now export reports as CSV."
 - **Be concise.** Each entry needs a bold title and two to four sentences of description. Link to the full documentation for details. The release notes entry is a summary, not a tutorial.
-- **Link to full documentation.** Every new feature and behavior change entry must link to the documentation that covers it in full. The release notes entry is not the source of truth — the documentation is.
+- **Link to full documentation.** Every new feature and behavior change entry must link to the documentation that covers it in full. The release notes entry is not the source of truth. The documentation is.
 - **List the most impactful items first.** Within each section, list items in order of impact to the user, not in order of development completion.
 - **Use consistent formatting.** Every entry in a section must follow the same structure: bold title, then description. Do not mix formats within a section.
 - **Do not disclose security issues prematurely.** Security updates must not be published until an investigation is complete and a fix is available. Include the standard security disclosure callout in every release that contains security updates.
@@ -79,13 +79,13 @@ Before writing, identify:
 | Section | Required? |
 |---|---|
 | Version number and date | Required |
-| What's new | Conditional — include when the release contains new features |
-| Changes to default behavior | Conditional — include when the release changes existing behavior |
-| Resolved issues | Conditional — include when the release fixes reported issues |
-| Known issues | Required — always link to the known issues page |
-| Upgrade guide | Conditional — include when users must take action before or during upgrading |
-| Security updates | Conditional — include when the release contains security fixes |
-| High-level summary | Optional — include for large releases with many changes |
+| What's new | Conditional: include when the release contains new features |
+| Changes to default behavior | Conditional: include when the release changes existing behavior |
+| Resolved issues | Conditional: include when the release fixes reported issues |
+| Known issues | Required: always link to the known issues page |
+| Upgrade guide | Conditional: include when users must take action before or during upgrading |
+| Security updates | Conditional: include when the release contains security fixes |
+| High-level summary | Optional: include for large releases with many changes |
 
 ---
 
@@ -107,9 +107,9 @@ Each respository has a set of required metadata fields that must be included in 
 - Good: "New features, behavior changes, and resolved issues for Nbeamex Coffee 2.16.0."
 - Bad: "Release notes."
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/nbeamex-coffee/release-notes/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/nbeamex-coffee/release-notes/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
-**keywords**: Comma-separated terms a reader might type to find this page. Include the product name, version numbers covered, and the types of changes in the most recent release — for example, feature names, resolved issue identifiers, and CVE numbers.
+**keywords**: Comma-separated terms a reader might type to find this page. Include the product name, version numbers covered, and the types of changes in the most recent release, for example, feature names, resolved issue identifiers, and CVE numbers.
 
 **description**: Two to three sentences summarizing the page. This text may appear in search engine results, assistant citations, and doc portal previews. Write in plain prose and avoid jargon. Cover:
 
@@ -135,7 +135,7 @@ Use the `Month Day, Year` date format. For example: `April 18, 2024`.
 
 This section is optional. Include it for large releases where a short orientation helps readers decide which sections to read.
 
-Write one to three sentences summarizing the most important changes in the release. Do not repeat information that is fully described in the sections below — the summary should orient the reader, not replace the entries.
+Write one to three sentences summarizing the most important changes in the release. Do not repeat information that is fully described in the sections below. The summary should orient the reader, not replace the entries.
 
 ---
 
@@ -170,7 +170,7 @@ Use one of these formulas as a starting point:
 
 ## Changes to default behavior section
 
-List changes that affect how the product behaves for existing users — without being new features or bug fixes. Examples include: a default setting changing its value, a deprecated option being removed, or a built-in timeout being adjusted.
+List changes that affect how the product behaves for existing users, without being new features or bug fixes. Examples include: a default setting changing its value, a deprecated option being removed, or a built-in timeout being adjusted.
 
 These entries are important because they can cause unexpected behavior for users who upgrade without reading the release notes. Write them clearly and always link to the documentation that describes the new behavior.
 
@@ -186,7 +186,7 @@ For each entry:
 
 List the issues fixed in this release. Each entry must include the issue identifier, linked to the issue in the issue tracker.
 
-For each entry, write one sentence in the past tense describing what was broken and what was fixed. Do not describe the technical cause or the fix implementation — focus on the user-facing symptom that is now resolved.
+For each entry, write one sentence in the past tense describing what was broken and what was fixed. Do not describe the technical cause or the fix implementation. Focus on the user-facing symptom that is now resolved.
 
 Format: "Fixed an issue where {symptom} ({issue ID with link})."
 
@@ -194,7 +194,7 @@ Format: "Fixed an issue where {symptom} ({issue ID with link})."
 
 ## Known issues section
 
-This section is always required. Do not list individual known issues inline — link to the standalone known issues page instead. Maintaining a separate known issues page keeps the release notes from becoming out of date as issues are resolved.
+This section is always required. Do not list individual known issues inline. Link to the standalone known issues page instead. Maintaining a separate known issues page keeps the release notes from becoming out of date as issues are resolved.
 
 Use this standard text, updated with the correct link: "You can find the list of known issues in the [Known issues]({link}) topic."
 
@@ -251,4 +251,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

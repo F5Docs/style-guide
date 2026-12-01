@@ -12,7 +12,7 @@ last-reviewed: 2026-04-02
 
 ## Guidance
 
-Use "set up" in most cases. Use "configure" only when describing a multi-step procedure that results in a specific product configuration — particularly when that term appears in the product UI or API.
+Use "set up" in most cases. Use "configure" only when describing a multi-step procedure that results in a specific product configuration, particularly when that term appears in the product UI or API.
 
 ## Examples
 

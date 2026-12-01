@@ -37,11 +37,9 @@ Avoid "above" and "below" entirely. Use the section name or a descriptive phrase
 
 Use "preceding" or "following" only when the reference is immediately adjacent and unambiguous.
 
-In the same document, bold the exact section or procedure name when linking without an anchor:
-> To do so, use the example from the **Setting up a virtual server**
+Always format a section or procedure reference as a link, even within the same document. The link carries the styling, so don't also bold or italicize the reference:
+> To do so, use the example from the [Setting up a virtual server](link)
 > procedure.
-
-Do not include individual cross-references within topics in TechComm content. Collect related links in a separate resources section at the end of the topic.
 
 When linking to external F5 documentation, use the full URL rather than masking the destination.
 

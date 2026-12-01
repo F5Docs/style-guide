@@ -20,8 +20,8 @@ In this tutorial, you will calibrate a burr grinder to a medium-coarse setting, 
 
 It is intended for home brewers who are new to manual brewing methods. It assumes that you have basic knowledge of:
 
-- [How drip coffee works](../concepts/drip-coffee-extraction.md) — how water temperature and contact time affect flavor.
-- [Types of coffee roast](../concepts/coffee-roasts.md) — the difference between light, medium, and dark roasts and how they affect grind size.
+- [How drip coffee works](../concepts/drip-coffee-extraction.md): how water temperature and contact time affect flavor.
+- [Types of coffee roast](../concepts/coffee-roasts.md): the difference between light, medium, and dark roasts and how they affect grind size.
 
 By the end of this tutorial, you will be able to:
 
@@ -34,7 +34,7 @@ By the end of this tutorial, you will be able to:
 
 ## Background
 
-Pour-over brewing is a manual method in which hot water is poured slowly and deliberately over a bed of ground coffee held in a cone-shaped filter. The brewer controls every variable — water temperature, pour rate, and total brew time — which makes it possible to produce a very clean, flavorful cup. It also makes it possible to make consistent mistakes, which is why calibration and technique matter.
+Pour-over brewing is a manual method in which hot water is poured slowly and deliberately over a bed of ground coffee held in a cone-shaped filter. The brewer controls every variable (water temperature, pour rate, and total brew time), which makes it possible to produce a very clean, flavorful cup. It also makes it possible to make consistent mistakes, which is why calibration and technique matter.
 
 A burr grinder crushes beans between two abrasive surfaces to produce grounds of a consistent size. Consistent particle size is essential for even extraction: if some particles are fine and some are coarse, the fine ones over-extract and turn bitter before the coarse ones have finished extracting.
 
@@ -55,7 +55,7 @@ Before you begin, ensure you have:
 
 ## Calibrate the grinder
 
-Calibrating the grinder before each session ensures the grind size matches the brewing method. Pour-over brewing requires a medium-coarse grind — coarser than espresso, finer than cold brew.
+Calibrating the grinder before each session ensures the grind size matches the brewing method. Pour-over brewing requires a medium-coarse grind, coarser than espresso and finer than cold brew.
 
 1. Place an empty container under the grinder chute.
 
@@ -67,7 +67,7 @@ Calibrating the grinder before each session ensures the grind size matches the b
 
 4. Examine the purged grounds. Rub a small amount between your fingers.
 
-    The grounds should feel like coarse sea salt — gritty but not powdery. If the grounds feel like fine sand, move the dial one step coarser. If they feel like gravel, move the dial one step finer.
+    The grounds should feel like coarse sea salt: gritty but not powdery. If the grounds feel like fine sand, move the dial one step coarser. If they feel like gravel, move the dial one step finer.
 
 5. Discard the purge grounds. The grinder is now calibrated for this session.
 
@@ -87,7 +87,7 @@ Preparing the brewer correctly before adding coffee removes the papery taste of 
 
 4. Set the brewer on top of your mug or carafe.
 
-5. Pour hot water slowly around the inside of the filter to rinse it. Use enough water to soak the filter completely — approximately 50 ml.
+5. Pour hot water slowly around the inside of the filter to rinse it. Use enough water to soak the filter completely, approximately 50 ml.
 
     Rinsing removes the papery taste from the filter and pre-heats the brewer and mug. A cold brewer drops the water temperature below the target range as soon as brewing starts.
 
@@ -109,7 +109,7 @@ Heat the kettle water to between 90°C and 96°C (194°F to 205°F). Water below
 
 3. Pour 30 grams of water slowly and evenly over the grounds in a small circular motion, starting from the centre and moving outward. This first pour is called the bloom.
 
-    The grounds will bubble and expand as trapped carbon dioxide — produced during roasting and released during brewing — escapes. The bloom indicates the beans are fresh. If there is no bubbling, the beans are likely stale.
+    The grounds will bubble and expand as trapped carbon dioxide (produced during roasting and released during brewing) escapes. The bloom indicates the beans are fresh. If there is no bubbling, the beans are likely stale.
 
 4. Wait 30 seconds for the bloom to complete. Do not pour during this time.
 
@@ -129,7 +129,7 @@ Heat the kettle water to between 90°C and 96°C (194°F to 205°F). Water below
 
 Evaluating the cup immediately after brewing helps you identify one specific adjustment to make for the next brew.
 
-1. Take a small sip while the coffee is still hot enough to taste clearly — around 60°C to 70°C.
+1. Take a small sip while the coffee is still hot enough to taste clearly, around 60°C to 70°C.
 
 2. Identify the dominant characteristic using the guide below.
 
@@ -152,6 +152,6 @@ In this tutorial, you:
 
 ## Next steps
 
-- [Adjust grind size for different pour-over brewers](../how-to/adjust-grind-pour-over.md) — how to adapt the grind calibration in this tutorial for the V60, Chemex, and Kalita Wave.
-- [Understand coffee extraction](../concepts/coffee-extraction.md) — the science behind why grind size, water temperature, and contact time affect flavor, which will help you diagnose problems faster.
-- [Prepare pour-over coffee](../how-to/brew-pour-over-coffee.md) — a task-focused reference for experienced brewers who no longer need the explanations and want a faster reference for the steps.
+- [Adjust grind size for different pour-over brewers](../how-to/adjust-grind-pour-over.md): how to adapt the grind calibration in this tutorial for the V60, Chemex, and Kalita Wave.
+- [Understand coffee extraction](../concepts/coffee-extraction.md): the science behind why grind size, water temperature, and contact time affect flavor, which will help you diagnose problems faster.
+- [Prepare pour-over coffee](../how-to/brew-pour-over-coffee.md): a task-focused reference for experienced brewers who no longer need the explanations and want a faster reference for the steps.

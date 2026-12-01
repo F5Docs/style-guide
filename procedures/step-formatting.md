@@ -33,11 +33,13 @@ Use substeps sparingly. If you need more than two levels of nesting, restructure
 
 Substep numbering: `1`, `a`, `i` (use the third level only when absolutely necessary).
 
-Avoid "in order to" in step text — use "to" instead.
+Avoid "in order to" in step text. Use "to" instead.
 
 If a step has a result the user needs to verify, include it as a separate sentence at the end of that step, not as its own step.
 
-Do not use "click" — use "select" for all UI interactions regardless of device.
+Do not use "click." Use "select" for all UI interactions regardless of device.
+
+If a step depends on a condition, state the condition first even though the instruction that follows is in the imperative. See [Conditional sentences](../grammar/conditional-sentences.md).
 
 ## Related
 

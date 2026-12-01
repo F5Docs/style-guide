@@ -41,7 +41,7 @@ If a pronoun could refer to more than one noun in the sentence or the sentence b
 - Don't: "Do not reuse a wildcard certificate across multiple domains. If you do this, revocation becomes difficult."
 - Do: "Do not reuse a wildcard certificate across multiple domains. A shared wildcard certificate makes revocation difficult if one domain is compromised."
 
-This matters more than it looks like it should, because ambiguous pronouns are one of the hardest things to machine-translate correctly -- the translated pronoun's gender, number, or case depends on which noun it refers to, and a translation engine can't resolve that ambiguity any better than a human reader can.
+This matters more than it looks like it should, because ambiguous pronouns are one of the hardest things to machine-translate correctly. The translated pronoun's gender, number, or case depends on which noun it refers to, and a translation engine can't resolve that ambiguity any better than a human reader can.
 
 Replacing a pronoun with its noun usually makes a sentence longer. If the sentence now exceeds the word limit, split it into two rather than shortening it back down with a vague pronoun. See [Sentence length](../voice-and-tone/sentence-length.md).
 

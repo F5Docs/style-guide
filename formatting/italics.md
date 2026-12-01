@@ -26,9 +26,9 @@ Use italics sparingly. In technical documentation, bold is preferred over italic
 
 ## Notes
 
-Do not use italics for UI elements — use bold. Do not use italics as a substitute for quotation marks. Do not use italics for new terms in NGINX documentation specifically — use roman (plain) text instead.
+Do not use italics for UI elements. Use bold instead. Do not use italics as a substitute for quotation marks. Do not use italics for new terms in NGINX documentation specifically. Use roman (plain) text instead.
 
-Hyperlinks should be bold, not italicized.
+Do not bold or italicize hyperlinks. Links are already visually distinct through underline and color styling applied by the publishing system. Bold stays reserved for UI labels and interaction points. See [Link text](../accessibility/link-text.md).
 
 ## Related
 

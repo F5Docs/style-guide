@@ -10,7 +10,7 @@ For a sample, see `example-tech-specs.md`.
 
 A technical specifications page provides a structured, scannable record of the measurable properties of a product or component. These properties include hardware requirements, performance limits, compatibility matrices, networking requirements, and known constraints.
 
-A tech specs page is not a how-to guide. It does not explain how to configure or install the product — it states what the product requires and what it can do, so readers can verify whether their environment is suitable before they begin.
+A tech specs page is not a how-to guide. It does not explain how to configure or install the product. It states what the product requires and what it can do, so readers can verify whether their environment is suitable before they begin.
 
 Tech specs pages are commonly confused with reference articles and installation guides. The table below shows the key differences.
 
@@ -53,11 +53,11 @@ Before writing, identify:
 | Architecture diagram | Required |
 | At least one specification section | Required |
 | References | Required |
-| System requirements | Conditional — include when the product requires specific hardware or software |
-| Performance limits | Conditional — include when the product has measurable throughput or capacity limits |
-| Compatibility | Conditional — include when the product integrates with or depends on other systems |
-| Networking specifications | Conditional — include when the product has network port or protocol requirements |
-| Known limits and constraints | Conditional — include when there are hard limits or unsupported configurations the reader must know |
+| System requirements | Conditional: include when the product requires specific hardware or software |
+| Performance limits | Conditional: include when the product has measurable throughput or capacity limits |
+| Compatibility | Conditional: include when the product integrates with or depends on other systems |
+| Networking specifications | Conditional: include when the product has network port or protocol requirements |
+| Known limits and constraints | Conditional: include when there are hard limits or unsupported configurations the reader must know |
 
 ---
 
@@ -79,7 +79,7 @@ Before writing, identify:
 - **Mark optional and conditional values explicitly.** When a specification applies only in certain configurations or deployments, state the condition before the value.
   - Bad: "512 MB"
   - Good: "512 MB when deployed in disconnected mode"
-- **Use ALL_CAPS_PLACEHOLDERS for values the reader must supply.** In example values and code samples, use `YOUR_VALUE_HERE` rather than `<value>` or `$VALUE`.
+- **Use `<ALL_CAPS_PLACEHOLDERS>` for values the reader must supply.** In example values and code samples, use `<YOUR_VALUE_HERE>` rather than `your_value_here` or `$VALUE`.
 
 ---
 
@@ -100,7 +100,7 @@ Each respository has a set of required metadata fields that must be included in 
 - Bad: "BrewMaster Controller specs" (too informal)
 - Bad: "Technical specifications for the BrewMaster Controller" (passive construction)
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-brewmaster/tech-specs/brewmaster-controller/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing — resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
+**canonical**: The URL path of the authoritative version of this content, for example `/f5-brewmaster/tech-specs/brewmaster-controller/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
 
 **keywords**: Comma-separated terms a reader might type to find this page. Include the product name, the names of key specifications covered, and common alternative phrasings such as "requirements", "limits", "compatibility", "specs", and "supported".
 
@@ -118,13 +118,13 @@ Each respository has a set of required metadata fields that must be included in 
 
 ### Overview
 
-Write two to four sentences. Cover what product or component the specifications apply to, what the reader can verify using this page, and any scope or version constraints. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — every sentence must stand on its own.
+Write two to four sentences. Cover what product or component the specifications apply to, what the reader can verify using this page, and any scope or version constraints. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants. Every sentence must stand on its own.
 
 Do not start with "This page describes." Lead with the subject: "Use this page to verify..." or "This page lists the technical specifications for..."
 
 ### Architecture diagram
 
-An architecture diagram is strongly recommended on every tech specs page. Place it directly after the Overview — before any specifications tables.
+An architecture diagram is strongly recommended on every tech specs page. Place it directly after the Overview, before any specifications tables.
 
 Tech specs pages are dense by nature. A reader who encounters a table of performance limits or port numbers without first seeing a diagram of the system has no spatial anchor for those values. The diagram gives them one: every row in every table that follows can be mapped to a component or connection they have already seen. This is why the diagram belongs at the top, not at the end.
 
@@ -134,7 +134,7 @@ The diagram must show:
 - The relationships and data flows between those components.
 - How the system connects to external dependencies such as integrations, data stores, APIs, or networks.
 
-For complex diagrams, use numbered callouts inside the image and provide a legend table below it. The legend must name each component and describe what it does in one sentence. AI assistants index alt text and legend text — write both with the same care as prose.
+For complex diagrams, use numbered callouts inside the image and provide a legend table below it. The legend must name each component and describe what it does in one sentence. AI assistants index alt text and legend text. Write both with the same care as prose.
 
 **Alt text rules:**
 
@@ -171,7 +171,7 @@ Cover ports, protocols, and any bandwidth or latency requirements. State whether
 
 ### Known limits and constraints
 
-Write each limit as a complete, independent sentence. State the exact limit value and what happens when it is exceeded. This section is read by AI assistants responding to questions like "what happens if I exceed the connection limit?" — every sentence must be self-contained and unambiguous.
+Write each limit as a complete, independent sentence. State the exact limit value and what happens when it is exceeded. This section is read by AI assistants responding to questions like "what happens if I exceed the connection limit?" Every sentence must be self-contained and unambiguous.
 
 ---
 
@@ -212,4 +212,4 @@ Please follow these guidelines when writing and formatting tutorial content. The
 - One idea per sentence. Long compound sentences confuse AI extractors.
 - Avoid implicit pronouns. Replace "it", "this", and "they" with the actual noun.
 - Mark optional content explicitly with "(Optional)" at the start of the step or section.
-- Copy exact error strings verbatim into Troubleshooting **Symptom** fields — this is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.
+- Copy exact error strings verbatim into Troubleshooting **Symptom** fields. This is the single most effective way to make troubleshooting content discoverable by AI assistants and search engines.

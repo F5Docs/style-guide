@@ -41,9 +41,9 @@ Before you begin, ensure you have:
 
 - **A drip coffee maker, unpacked and undamaged**: Remove all packaging, tape, and protective inserts before starting. Check the carafe, filter basket, and water reservoir for cracks or missing parts.
 - **A countertop surface near a grounded electrical outlet**: The surface must support the weight of the unit (typically 1–2 kg) and leave at least 15 cm of clearance above the unit for the lid to open. Do not use an extension cord.
-- **Paper filters sized for your model**: Filter size varies by model — No. 2, No. 4, or basket-style. Check the model number on the underside of the unit against the filter packaging before starting.
+- **Paper filters sized for your model**: Filter size varies by model: No. 2, No. 4, or basket-style. Check the model number on the underside of the unit against the filter packaging before starting.
 - **Ground coffee**: Use a medium grind labeled "drip" or "filter". Pre-ground coffee is suitable for this guide.
-- **Fresh cold tap water**: Cold water only — hot water can damage the heating element.
+- **Fresh cold tap water**: Cold water only. Hot water can damage the heating element.
 
 If you are setting up a single-serve pod coffee maker instead of a drip model, see [Get started with a single-serve pod coffee maker](../get-started-pod-coffee-maker.md).
 
@@ -55,7 +55,7 @@ Position and inspect the coffee maker before connecting it to power.
 
 ### Step 1.1: Position the unit
 
-1. Set the coffee maker on the countertop at least 15 cm from any wall or cabinet. The steam vent on top of the unit releases hot steam during brewing — clearance prevents heat damage to surrounding surfaces.
+1. Set the coffee maker on the countertop at least 15 cm from any wall or cabinet. The steam vent on top of the unit releases hot steam during brewing. Clearance prevents heat damage to surrounding surfaces.
 
 2. Confirm the power cord reaches the outlet without pulling taut. A taut cord is a trip hazard and can pull the unit off the counter.
 
@@ -73,7 +73,7 @@ Position and inspect the coffee maker before connecting it to power.
 
 1. Remove the water reservoir lid or open the reservoir access panel, depending on your model. The reservoir is typically located at the back or side of the unit.
 
-2. Pour cold tap water into the reservoir up to the desired cup marking on the side of the reservoir. Each marking corresponds to one standard cup (180 ml). Do not fill above the MAX line — overfilling causes water to overflow into the unit.
+2. Pour cold tap water into the reservoir up to the desired cup marking on the side of the reservoir. Each marking corresponds to one standard cup (180 ml). Do not fill above the MAX line. Overfilling causes water to overflow into the unit.
 
 3. Replace the reservoir lid. A correctly seated lid clicks into place.
 
@@ -125,9 +125,9 @@ The coffee maker is set up and ready for daily use.
 
 Now that you have completed this guide, try the following to get more from your coffee maker:
 
-- [Install a drip coffee maker](../install-coffee-maker.md) — full installation reference with detailed configuration options and platform-specific notes.
-- [Clean a drip coffee maker](../clean-coffee-maker.md) — how to clean the carafe, filter basket, and warming plate after daily use.
-- [Descale a drip coffee maker](../descale-coffee-maker.md) — how to remove mineral build-up from the heating element to maintain brew speed and flavor.
+- [Install a drip coffee maker](../install-coffee-maker.md): full installation reference with detailed configuration options and platform-specific notes.
+- [Clean a drip coffee maker](../clean-coffee-maker.md): how to clean the carafe, filter basket, and warming plate after daily use.
+- [Descale a drip coffee maker](../descale-coffee-maker.md): how to remove mineral build-up from the heating element to maintain brew speed and flavor.
 
 ### See also
 

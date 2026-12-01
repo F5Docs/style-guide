@@ -12,7 +12,7 @@ last-reviewed: 2026-04-16
 
 ## Guidance
 
-Write doc titles that are descriptive, unique, and concise. Target 60 characters. Never exceed 70 characters. Titles longer than 60 characters may be truncated in search results. Don't include product names in titles -- the product name belongs in the doc description and is already visible in the breadcrumb path.
+Write doc titles that are descriptive, unique, and concise. Target 60 characters. Never exceed 70 characters. Titles longer than 60 characters may be truncated in search results. Don't include product names in titles. The product name belongs in the doc description and is already visible in the breadcrumb path.
 
 ## Examples
 
@@ -45,7 +45,7 @@ Every doc title must be unique. Duplicate titles make it harder for users and se
 A unique title doesn't prevent duplicate-content problems on its own. Every page sets a `canonical` front matter key identifying the URL path of the authoritative version of its content. See the [metadata reference](../templates/metadata-reference.md) for how to fill in `canonical` and other front matter keys.
 
 ### Format
-Use sentence case. Start with the most important word — typically an imperative verb for tasks, or a noun for concepts and reference topics:
+Use sentence case. Start with the most important word: typically an imperative verb for tasks, or a noun for concepts and reference topics.
 
 - Tasks: "Install on bare metal," "Configure rate limiting"
 - Concepts: "Rate limiting overview," "Health monitor types"

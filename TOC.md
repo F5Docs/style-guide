@@ -1,4 +1,4 @@
-# F5 Technical Writing Style Guide — Table of Contents
+# F5 Technical Writing Style Guide: Table of Contents
 
 ## Accessibility
 - [Alt text](accessibility/alt-text.md)
@@ -73,7 +73,7 @@
 - [F5 product names](terminology/f5-product-names.md)
 - [Language and spelling](terminology/language-and-spelling.md)
 - [Latin abbreviations](terminology/latin-abbreviations.md)
-- [Login vs. Log in](terminology/login-vs-log-in.md)
+- [Login, log in, and sign in](terminology/login-vs-log-in.md)
 - [UI terms](terminology/ui-terms.md)
 - [Update vs. Upgrade](terminology/update-vs-upgrade.md)
 - [Word list](terminology/word-list.md)

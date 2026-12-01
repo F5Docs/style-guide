@@ -12,7 +12,7 @@ f5-landing-page: true
 f5-personas: [{devops | netops | secops | support}]
 f5-product: {PRODUCT_NAME}
 f5-subtitle: {Short value-proposition phrase, displayed directly under the page title}
-url: {This page's own URL path, for example /f5-kitchen/. Required because this is an index page — Hugo does not derive its URL implicitly.}
+url: {This page's own URL path, for example /f5-kitchen/. Required because this is an index page: Hugo does not derive its URL implicitly.}
 weight: 100
 ---
 
@@ -20,12 +20,12 @@ weight: 100
 
 > This template includes writing instructions and boilerplate text that you can customize, use as-is, or completely replace with your own text. This text is indicated in {curly brackets}. Make sure you replace the placeholders with your own text.
 
-{Optional: a single-line callout above the About section — for example a trial link or an included-content shortcode. Remove if not needed.}
+{Optional: a single-line callout above the About section, for example a trial link or an included-content shortcode. Remove if not needed.}
 
 ## About
 
 [//]: # "This section introduces the product to a reader: give a short 1-2 sentence summary of what the product does and its value to the reader."
-[//]: # "Name specific functionality it provides: avoid ambiguous descriptions such as 'enables efficiency' — focus on what makes it unique."
+[//]: # "Name specific functionality it provides: avoid ambiguous descriptions such as 'enables efficiency'; focus on what makes it unique."
 [//]: # "Use underscores for _italics_, and double asterisks for **bold**."
 [//]: # "Backticks are for `monospace`, used sparingly and reserved mostly for executable names - they can cause formatting problems. Avoid them in tables: use italics instead."
 
@@ -55,7 +55,7 @@ weight: 100
   {{</card>}}
 {{</card-section>}}
 
-## {Optional: named topic section — for example "Workshops"}
+## {Optional: named topic section, for example "Workshops"}
 
 [//]: # "Add a named H2 or H3 section when you have a distinct group of content worth calling out on its own, such as workshops, tutorials, or a major feature area. Remove if not needed."
 

@@ -33,7 +33,7 @@ Keep sentences short. Task-oriented sentences: 20 words maximum. Conceptual sent
 
 Read your writing aloud. If you run out of breath before finishing a sentence, it's too long.
 
-Break long sentences at natural joints -- conjunctions, relative clauses, and prepositional phrases are good split points.
+Break long sentences at natural joints: conjunctions, relative clauses, and prepositional phrases are good split points.
 
 Limit noun clusters to three words. A noun cluster is a string of nouns used as modifiers:
 - Don't: BIG-IP system configuration file location setting

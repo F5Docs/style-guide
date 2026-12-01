@@ -42,7 +42,7 @@ Approved uses:
 - Add a brief explanation of a word or part of a sentence: "Increase the connection limit gradually (no more than 100 per minute)."
 - Give an alternative: "Edit the primary (backup) configuration file."
 
-When you count words toward the sentence-length limit, text in parentheses counts as one word in its surrounding sentence -- see [Sentence length](../voice-and-tone/sentence-length.md).
+When you count words toward the sentence-length limit, text in parentheses counts as one word in its surrounding sentence. See [Sentence length](../voice-and-tone/sentence-length.md).
 
 Don't use parentheses to hold a full independent clause as an aside. If the aside is important enough to include, give it its own sentence.
 

@@ -12,7 +12,7 @@ last-reviewed: 2026-07-15
 
 ## Guidance
 
-Do not use "please" or "thank you" in technical documentation. Neither word changes what the reader needs to do, and both slow down a reader who's scanning for the next step. Technical docs are reference material, not correspondence — the reader isn't doing the writer a favor by following instructions.
+Do not use "please" or "thank you" in technical documentation. Neither word changes what the reader needs to do, and both slow down a reader who's scanning for the next step. Technical docs are reference material, not correspondence. The reader isn't doing the writer a favor by following instructions.
 
 ## Examples
 

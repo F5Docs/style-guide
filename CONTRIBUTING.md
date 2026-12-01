@@ -13,14 +13,14 @@ This guide is a living document. Contributions from writers, editors, and subjec
 1. Create a branch from `main` using the naming convention `feat/your-topic-name`.
 2. Use the template in [templates/guideline-template.md](templates/guideline-template.md) for all new files.
 3. Place your file in the appropriate category folder:
-   - `accessibility/` — accessibility standards
-   - `error-messages/` — error message writing and publishing guidelines
-   - `formatting/` — visual and structural formatting rules
-   - `grammar/` — grammar rules and usage
-   - `procedures/` — rules for writing tasks and instructions
-   - `punctuation/` — punctuation usage
-   - `terminology/` — word choice and specific term guidance
-   - `voice-and-tone/` — tone, style, and language principles
+   - `accessibility/`: accessibility standards
+   - `error-messages/`: error message writing and publishing guidelines
+   - `formatting/`: visual and structural formatting rules
+   - `grammar/`: grammar rules and usage
+   - `procedures/`: rules for writing tasks and instructions
+   - `punctuation/`: punctuation usage
+   - `terminology/`: word choice and specific term guidance
+   - `voice-and-tone/`: tone, style, and language principles
 4. Update [TOC.md](TOC.md) to include your new file in alphabetical order within its section.
 5. Update the `Related` section of any existing files that are relevant to your new guideline.
 6. Link your MR to a Jira ticket. For minor fixes and typos, use the [catch-all housekeeping ticket](https://jira.f5net.com/browse/TECHDOCS-4373).
@@ -37,7 +37,7 @@ Downstream documentation repos include this repo as a submodule (for example, [n
 - Set `last-reviewed` to the date you created or last updated the file (YYYY-MM-DD format).
 - The Guidance section should be two to three sentences maximum. Lead with the rule, not the exception.
 - Examples are required. Every guideline needs at least one Do and one Don't.
-- The Notes section is optional. Omit it if there's nothing to add — an empty section is worse than no section.
+- The Notes section is optional. Omit it if there's nothing to add. An empty section is worse than no section.
 
 ## Style decisions and conflicts
 
