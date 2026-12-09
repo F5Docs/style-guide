@@ -99,8 +99,6 @@ Each respository has a set of required metadata fields that must be included in 
 - Good: "Install NGINX Agent on Ubuntu"
 - Bad: "How to install NGINX Agent on Ubuntu" or "Installing NGINX Agent"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/install/drip-coffee-maker/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
-
 **keywords**: Comma-separated terms a reader might type to find this guide. Include the product name, package name, CLI commands used in the guide, the platform and version, and common alternative phrasings such as "setup", "deploy", or "get started".
 
 **description**: Two to three sentences summarizing the page. This text may appear in search engine results, assistant citations, and doc portal previews. Write in plain prose and avoid jargon. Cover:
@@ -110,6 +108,10 @@ Each respository has a set of required metadata fields that must be included in 
 - Sentence 3 (optional): supported platforms, versions, or scope limits
 
 **personas**: The roles the page is for. Accepted values: `devops`, `netops`, `secops`, `support`. List every role that applies.
+
+### Optional fields
+
+**canonical**: Optional. Delete it unless another doc set has a page that should rank instead of this one. Enter that URL, or `TODO` if you're not sure. See [metadata reference](../metadata-reference.md).
 
 ---
 

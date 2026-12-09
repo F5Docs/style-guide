@@ -31,7 +31,7 @@ Metadata must be valid YAML. Quote a value with single (`'`) or double (`"`) quo
 | `f5-files` | array of paths | Administrative | Required (include-only key) | Used only in include files, to list every location where the include is reused. The Watchdocs catalog script keeps it up to date from the `include` shortcodes. An include should be used in at least two places. If it's used in only one, inline the content instead. |
 | `f5-resource` | string (URL) | Administrative | Optional | Link to the source of an artifact used in the doc (for example, a diagramming tool file), so others can update it later. |
 | `url` | string (URL path) | Structural | Required for index pages | Defines a custom URL path for the page. Leaf pages derive their URL path implicitly from their file path and don't need this key; index pages (`_index.md`) do. Example: `url: /nginx-app-protect-waf/v5/admin-guide/` |
-| `canonical` | string (URL path) | Structural | Required | The URL path of the authoritative version of this content. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing: resolving it is expected to happen during PR review. Example: `canonical: /nginx-app-protect-waf/v5/admin-guide/` |
+| `canonical` | string (URL path) | Structural | Optional | The URL path of the page that should rank instead of this one. Most pages don't need it. See [When to set canonical](#when-to-set-canonical). Example: `canonical: /nginx-app-protect-waf/v5/admin-guide/` |
 | `cascade` | array | Structural | Optional | Hugo feature for applying metadata to child pages, for example EOL banners. |
 | `draft` | `true`/`false` | Administrative | Optional | Controls whether the page is published. |
 | `headless` | `true`/`false` | Structural | Optional | Indicates the page shouldn't appear in site navigation. |
@@ -51,20 +51,32 @@ This key isn't rendered in the product UI, but search indexes and docs-as-code t
 
 The Watchdocs catalog script syncs these keys with the documentation catalog: `title`, `description`, `f5-product`, `f5-content-type`, `f5-review-priority`, `f5-keywords`, `f5-personas`, `f5-docs`, and `f5-files`. It also records each page's code URL, public URL, and last content change from the repository. The script opens a pull request with the metadata it adds or changes, such as `f5-docs` IDs and approved product names in place of aliases.
 
-## Why canonical matters
+## When to set canonical
 
-A canonical URL is the version of a page that search engines choose to index and rank. When duplicate or near-duplicate content exists at more than one URL, search engines pick one canonical version. The `canonical` front matter key tells search engines which URL is authoritative for a given piece of content.
+A canonical URL is the version of a page that search engines choose to index and rank. When the same content exists at more than one URL, search engines pick one. The `canonical` front matter key tells them which URL should rank. For deeper background, see Semrush's [Canonical URLs guide](https://www.semrush.com/blog/canonical-url-guide/).
 
-Canonical values matter because they:
+Every published page has a canonical link. When `canonical` is absent from the front matter, the site points that link at the page itself. Most pages need nothing.
 
-- Keep duplicate pages out of search results and avoid keyword cannibalization, where multiple pages compete for the same search terms.
-- Consolidate link equity on the authoritative page, even when external links point to a different version.
-- Simplify analytics: attribute traffic and conversions to one URL instead of several duplicate URLs.
-- Reduce wasted crawl budget on large sites.
+Set `canonical` only when another doc set publishes a page substantively similar to this one that should rank instead. Set the key on the page that should not rank, and point it at the page that should.
 
-Set a self-referencing `canonical` value on every page, even when no duplicate exists. This practice removes ambiguity and makes search engine indexing more predictable.
+### The rule
 
-For deeper background, see Semrush's [Canonical URLs guide](https://www.semrush.com/blog/canonical-url-guide/).
+| Case | Action |
+|---|---|
+| Page is unique (most pages) | Omit the key |
+| Another doc set has a substantively similar page that should rank | Set `canonical` to that URL |
+| Other versions of the same doc set, all supported | Omit from all of them. Supported versions are distinct content, not duplicates |
+| Version archived, newer supported versions remain | `canonical` points to the current equivalent at a version-agnostic address. DocOps Engineering applies this during archiving |
+| Product archived, no replacement (for example, NGINX Amplify) | Omit. The page keeps its self-referential canonical link |
+| Contributor doesn't know | `canonical: TODO`, resolved at tech review |
+
+### Archived documentation
+
+DocOps Engineering applies the archived-documentation row during the archive process. Don't set it by hand. See the [archive policy](https://github.com/F5Docs/content-strategy/blob/main/policies/product-documentation-archive-policy.md) for the version-agnostic address pattern.
+
+### If you're not sure
+
+Deciding which page should rank is a content-ownership call, not a mechanical one. If it's not obvious, set `canonical: TODO`, per the table above, and let tech review resolve it. Don't guess at a URL, and don't delete the line just to clear it.
 
 ## Example
 
@@ -76,7 +88,6 @@ description: >
   Use this page to verify hardware requirements, confirm platform compatibility, and look up
   performance limits and networking requirements before deployment.
   These specifications apply to NGINX Instance Manager 3.x running on supported platforms.
-canonical: /nginx-instance-manager/tech-specs/
 f5-content-type: tech-specs
 f5-keywords: "NIM, technical specifications, system requirements, performance limits, compatibility, networking, ports, protocols, supported platforms"
 f5-personas: ["devops", "netops"]

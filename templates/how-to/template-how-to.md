@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what the reader will configure or achieve.}
   {Sentence 2: why they would need to do this.}
   {Sentence 3 (optional): any important constraints or scope boundaries.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/how-to/prepare-pour-over-coffee/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: how-to
 f5-keywords: "{keyword1}, {keyword2}, {keyword3}"
 f5-personas: [{devops | netops | secops | support}]

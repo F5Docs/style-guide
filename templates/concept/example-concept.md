@@ -7,7 +7,6 @@ description: >
   problems and adjust any brew method deliberately. This document covers the principles of
   extraction that apply across all brew methods; for method-specific instructions, see the
   how-to guides listed in References.
-canonical: /f5-kitchen/concepts/coffee-extraction/
 f5-content-type: concept
 f5-keywords: "coffee extraction, extraction yield, over-extraction, under-extraction, brew ratio, grind size, contact time, soluble compounds, French press, pour-over, drip"
 f5-personas: ["devops", "netops"]
