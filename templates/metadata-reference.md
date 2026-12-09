@@ -59,26 +59,24 @@ Every published page has a canonical link. When `canonical` is absent from the f
 
 Set `canonical` only when another doc set publishes a page substantively similar to this one that should rank instead. Set the key on the page that should not rank, and point it at the page that should.
 
-### Which page should rank
+### The rule
 
-1. Identify which product the content primarily documents. That doc set's page should rank.
-2. If the content belongs to both, identify which team maintains it. The maintained page should rank.
-3. If neither question settles it, ask the information architect. Don't guess.
-
-### When not to set canonical
-
-- **Other versions of the same doc set.** Supported versions are distinct content, not duplicates. Each version should rank for itself, so leave the key out of all of them.
-- **Shared includes.** An include is reused text inside a page. Reusing an include never makes two pages the same page.
+| Case | Action |
+|---|---|
+| Page is unique (most pages) | Omit the key |
+| Another doc set has a substantively similar page that should rank | Set `canonical` to that URL |
+| Other versions of the same doc set, all supported | Omit from all of them. Supported versions are distinct content, not duplicates |
+| Version archived, newer supported versions remain | `canonical` points to the current equivalent at a version-agnostic address. DocOps Engineering applies this during archiving |
+| Product archived, no replacement (for example, NGINX Amplify) | Omit. The page keeps its self-referential canonical link |
+| Contributor doesn't know | `canonical: TODO`, resolved at tech review |
 
 ### Archived documentation
 
-When F5 archives a version and newer supported versions remain, the archived pages take a `canonical` that points to the current equivalent at a version-agnostic address. When F5 archives a product and no replacement exists, the key stays out, and the page keeps its self-referential canonical link.
-
-DocOps Engineering applies this during the archive process. Don't set it by hand. See the [archive policy](https://github.com/F5Docs/content-strategy/blob/main/policies/product-documentation-archive-policy.md).
+DocOps Engineering applies the archived-documentation row during the archive process. Don't set it by hand. See the [archive policy](https://github.com/F5Docs/content-strategy/blob/main/policies/product-documentation-archive-policy.md) for the version-agnostic address pattern.
 
 ### If you're not sure
 
-Set `canonical: TODO`. You don't need to know whether another doc set has a similar page. A reviewer resolves `TODO` before merge. Don't guess at a URL, and don't delete the line just to clear it.
+Deciding which page should rank is a content-ownership call, not a mechanical one. If it's not obvious, set `canonical: TODO`, per the table above, and let tech review resolve it. Don't guess at a URL, and don't delete the line just to clear it.
 
 ## Example
 
