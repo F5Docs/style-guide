@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what the reader will do and what they will have at the end.}
   {Sentence 2: what the primary feature does or enables.}
   {Sentence 3 (optional): intended audience, scope limits, or assumed knowledge.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/getting-started/drip-coffee-maker/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: tutorial
 f5-keywords: "{keyword1}, {keyword2}, {keyword3}, quickstart, first steps, introduction"
 f5-personas: [{devops | netops | secops | support}]

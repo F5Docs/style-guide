@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what the reader will install and where. Write in plain prose and avoid jargon.}
   {Sentence 2: what the installed component does or enables.}
   {Sentence 3 (optional): supported platforms, versions, or scope limits.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/install/drip-coffee-maker/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: installation-guide
 f5-keywords: "{keyword1}, {keyword2}, {keyword3}, {platform}, {package-manager}, {CLI command}"
 f5-personas: [{devops | netops | secops | support}]

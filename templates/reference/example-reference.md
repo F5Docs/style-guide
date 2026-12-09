@@ -6,7 +6,6 @@ description: >
   value, and a description of its effect on the brew. This reference applies to drip coffee makers
   with a manual control panel; models with a digital display may include additional settings not
   listed here.
-canonical: /f5-kitchen/reference/drip-coffee-maker-settings/
 f5-content-type: reference
 f5-keywords: "coffee maker, drip coffee, brew strength, keep-warm, indicator light, settings, carafe, filter basket, water reservoir, configuration"
 f5-personas: ["devops", "netops"]
