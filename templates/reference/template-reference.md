@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what component or set of entries this article covers.}
   {Sentence 2: what the reader can use this article to look up.}
   {Sentence 3 (optional): scope limits, such as the product version this applies to.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/reference/drip-coffee-maker-settings/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: reference
 f5-keywords: "{component name}, {parameter1}, {parameter2}, {keyword3}, config, settings, options, parameters"
 f5-personas: [{devops | netops | secops | support}]

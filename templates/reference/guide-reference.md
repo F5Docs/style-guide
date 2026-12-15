@@ -98,8 +98,6 @@ Each respository has a set of required metadata fields that must be included in 
 - Good: "Instance Manager API: list instances"
 - Bad: "How to configure NGINX Agent" or "Configuring NGINX Agent"
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-kitchen/reference/drip-coffee-maker-settings/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
-
 **keywords**: Comma-separated terms a reader might type to find this article. Include the component name, all parameter names covered in the article, and common alternative phrasings such as "config", "settings", "options", or "parameters".
 
 **description**: Two to three sentences summarizing the page. This text may appear in search engine results, assistant citations, and doc portal previews. Write in plain prose and avoid jargon. Cover:
@@ -109,6 +107,10 @@ Each respository has a set of required metadata fields that must be included in 
 - Sentence 3 (optional): scope limits, such as the product version this applies to
 
 **personas**: The roles the page is for. Accepted values: `devops`, `netops`, `secops`, `support`. List every role that applies.
+
+### Optional fields
+
+**canonical**: Optional. Delete it unless another doc set has a page that should rank instead of this one. Enter that URL, or `TODO` if you're not sure. See [metadata reference](../metadata-reference.md).
 
 ---
 

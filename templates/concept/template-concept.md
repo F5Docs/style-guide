@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what the concept is, in plain language. Write in plain prose and avoid jargon.}
   {Sentence 2: why it matters to the reader or what it enables.}
   {Sentence 3 (optional): scope, boundaries, or what this document does not cover.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/concepts/coffee-extraction/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: concept
 f5-keywords: "{concept name}, {related term}, {synonym}, {product or domain context}"
 f5-personas: [{devops | netops | secops | support}]

@@ -100,8 +100,6 @@ Each respository has a set of required metadata fields that must be included in 
 - Bad: "BrewMaster Controller specs" (too informal)
 - Bad: "Technical specifications for the BrewMaster Controller" (passive construction)
 
-**canonical**: The URL path of the authoritative version of this content, for example `/f5-brewmaster/tech-specs/brewmaster-controller/`. Ask the contributor for this value directly. If they don't know it yet, set `canonical: TODO` rather than guessing. Resolving it is expected to happen during PR review. See [metadata reference](../metadata-reference.md) for the full list of metadata keys.
-
 **keywords**: Comma-separated terms a reader might type to find this page. Include the product name, the names of key specifications covered, and common alternative phrasings such as "requirements", "limits", "compatibility", "specs", and "supported".
 
 **description**: Two to three sentences summarizing the page. This text may appear in search engine results, assistant citations, and doc portal previews. Write in plain prose and avoid jargon. Cover:
@@ -111,6 +109,10 @@ Each respository has a set of required metadata fields that must be included in 
 - Sentence 3 (optional): version scope or platform constraints.
 
 **personas**: The roles the page is for. Accepted values: `devops`, `netops`, `secops`, `support`. List every role that applies.
+
+### Optional fields
+
+**canonical**: Optional. Delete it unless another doc set has a page that should rank instead of this one. Enter that URL, or `TODO` if you're not sure. See [metadata reference](../metadata-reference.md).
 
 ---
 

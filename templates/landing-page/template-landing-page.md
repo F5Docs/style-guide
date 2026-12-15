@@ -3,7 +3,7 @@ title: {Product name}
 description: >
   {Sentence 1: what the product is and the core value it provides.}
   {Sentence 2: what it's part of, or the problem it solves. Mention a parent product family if applicable.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 cascade:
   logo: "{Product-Name-product-icon.svg}"
 f5-content-type: landing-page

@@ -4,7 +4,6 @@ description: >
   These release notes cover Nbeamex Coffee version 2.16.0, released April 18, 2024.
   This release introduces organically sourced beans, recyclable packaging, and resolves
   two reported issues affecting the grinder and post-consumption side effects.
-canonical: /f5-kitchen/nbeamex-coffee/release-notes/
 f5-content-type: release-notes
 f5-keywords: "Nbeamex Coffee, release notes, 2.16.0, organic beans, recyclable packaging, grinder fix, CVE-2024-9999"
 f5-personas: ["devops", "netops", "secops"]

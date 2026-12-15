@@ -5,7 +5,6 @@ description: >
   A drip coffee maker automates hot water flow through ground coffee, producing a full carafe with
   minimal manual effort. This guide covers countertop installation only; for built-in or under-cabinet
   models, see the model-specific installation guide supplied with your unit.
-canonical: /f5-kitchen/install/drip-coffee-maker/
 f5-content-type: installation-guide
 f5-keywords: "coffee maker, drip coffee, install, setup, carafe, filter basket, water reservoir, brew, countertop"
 f5-personas: ["devops", "netops"]

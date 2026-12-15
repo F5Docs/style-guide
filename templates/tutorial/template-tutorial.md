@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what skill the reader will learn and what they will build or produce.}
   {Sentence 2: why that skill matters or what it enables.}
   {Sentence 3 (optional): intended audience and any assumed knowledge.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/tutorials/brew-pour-over-coffee-with-a-burr-grinder/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: tutorial
 f5-keywords: "{product name}, {skill}, {keyword3}, tutorial, learn, step by step, beginner"
 f5-personas: [{devops | netops | secops | support}]

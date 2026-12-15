@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what product, component, or system this page covers.}
   {Sentence 2: what types of specifications the reader can look up here, for example: hardware requirements, performance limits, or compatibility matrices.}
   {Sentence 3 (optional): version scope or platform constraints this page applies to.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-brewmaster/tech-specs/brewmaster-controller/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: tech-specs
 f5-keywords: "{component name}, {spec1}, {spec2}, technical specifications, requirements, limits, performance, compatibility"
 f5-personas: [{devops | netops | secops | support}]

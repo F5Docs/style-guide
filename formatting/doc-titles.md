@@ -42,7 +42,7 @@ Don't include product names in titles. The product name appears in the breadcrum
 Every doc title must be unique. Duplicate titles make it harder for users and search engines to distinguish between pages.
 
 ### Duplicate content
-A unique title doesn't prevent duplicate-content problems on its own. Every page sets a `canonical` front matter key identifying the URL path of the authoritative version of its content. See the [metadata reference](../templates/metadata-reference.md) for how to fill in `canonical` and other front matter keys.
+A unique title doesn't prevent duplicate-content problems on its own. Every page has a canonical URL that tells search engines which page should rank, and the site points each page at itself by default. Set the `canonical` front matter key only when another doc set has a page that should rank instead. See the [metadata reference](../templates/metadata-reference.md) for how to fill in `canonical` and other front matter keys.
 
 ### Format
 Use sentence case. Start with the most important word: typically an imperative verb for tasks, or a noun for concepts and reference topics.
