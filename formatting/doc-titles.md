@@ -12,7 +12,7 @@ last-reviewed: 2026-04-16
 
 ## Guidance
 
-Write doc titles that are descriptive, unique, and concise. Target 30-60 characters. Never exceed 70 characters. Titles longer than 60 characters may be truncated in search results. Don't include product names in titles. The product name belongs in the doc description and is already visible in the breadcrumb path.
+Write doc titles that are descriptive, unique, and concise. Target 30-60 characters. Never exceed 70 characters. Titles longer than 60 characters may be truncated in search results. In general, don't include product names in titles. The product name belongs in the doc description and is already visible in the breadcrumb path. Getting started guides are an exception. See [Product names](#product-names) for details.
 
 ## Examples
 
