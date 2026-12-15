@@ -12,7 +12,7 @@ last-reviewed: 2026-04-16
 
 ## Guidance
 
-Write doc titles that are descriptive, unique, and concise. Target 60 characters. Never exceed 70 characters. Titles longer than 60 characters may be truncated in search results. Don't include product names in titles. The product name belongs in the doc description and is already visible in the breadcrumb path.
+Write doc titles that are descriptive, unique, and concise. Target 30-60 characters. Never exceed 70 characters. Titles longer than 60 characters may be truncated in search results. Don't include product names in titles. The product name belongs in the doc description and is already visible in the breadcrumb path.
 
 ## Examples
 
@@ -33,10 +33,12 @@ Write doc titles that are descriptive, unique, and concise. Target 60 characters
 ## Notes
 
 ### Length
-Target 60 characters. Google truncates titles at around 580 pixels, which is approximately 60 characters. Titles up to 70 characters are acceptable when necessary, but anything beyond 70 risks truncation in search results. Front-load the most important words. If truncation occurs, the most relevant part of the title still appears.
+Target 30-60 characters. Google truncates titles at around 580 pixels, which is approximately 60 characters. Titles up to 70 characters are acceptable when necessary, but anything beyond 70 risks truncation in search results. Front-load the most important words. If truncation occurs, the most relevant part of the title still appears.
+
+If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 ### Product names
-Don't include product names in titles. The product name appears in the breadcrumb path and should be covered in the doc description. Including the product name in the title uses up valuable characters and pushes the descriptive content further right where it may be truncated.
+Don't include product names in titles, with the exception of "Get started with {product or feature name}". The product name appears in the breadcrumb path, keywords and should be covered in the doc description. Including the product name in the title uses up valuable characters and pushes the descriptive content further right where it may be truncated.
 
 ### Uniqueness
 Every doc title must be unique. Duplicate titles make it harder for users and search engines to distinguish between pages.
