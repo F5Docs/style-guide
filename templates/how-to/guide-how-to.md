@@ -95,7 +95,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Ask your team lead or the technical writers if you are unsure which name to use. You can also check the name of an existing document for the same product.
 
-**title**: Use an imperative verb phrase, the same verb form you would use to tell someone what to do. Keep it under 60 characters so it fits cleanly in navigation menus and search results.
+**title**: Use an imperative verb phrase, the same verb form you would use to tell someone what to do. Keep it under 60 characters so it fits cleanly in navigation menus and search results. If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 - Good: "Connect NGINX Plus container images"
 - Bad: "How to connect NGINX Plus container images" or "Connecting NGINX Plus container images"

@@ -94,7 +94,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Check an existing document for the same product if you are unsure which name to use.
 
-**title**: Use a verb phrase that describes what the reader will learn to do. Keep it under 60 characters.
+**title**: Use a verb phrase that describes what the reader will learn to do. Keep it under 60 characters. If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 - Good: "Build a pour-over coffee setup"
 - Bad: "How to build a pour-over coffee setup" or "Building a pour-over coffee setup"

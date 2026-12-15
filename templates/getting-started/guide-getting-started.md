@@ -94,7 +94,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Check an existing document for the same product if you are unsure which name to use.
 
-**title**: Use "Get started with {product or feature name}". Keep it under 60 characters.
+**title**: Use "Get started with {product or feature name}". Keep it under 60 characters. If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 - Good: "Get started with NGINX Agent"
 - Bad: "Getting started with NGINX Agent" or "How to get started with NGINX Agent"
