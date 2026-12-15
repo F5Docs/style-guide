@@ -9,14 +9,14 @@ When you need to apply or check a style rule, read the relevant topic file from 
     accessibility/     alt-text, color, link-text
     error-messages/    error-message-strings, published-error-messages,
                        writing-error-messages
-    formatting/        bold, capitalization, code-blocks, dates-and-times,
-                       doc-titles, headings, hyphens, italics, lists, numbers,
-                       placeholders, tables
+    formatting/        admonitions, bold, capitalization, code-blocks,
+                       dates-and-times, doc-titles, headings, hyphens, italics,
+                       lists, numbers, placeholders, tables
     grammar/           and-or, articles, conditional-sentences, gerunds,
                        if-vs-whether, may-can-might, noun-clusters,
                        parallel-structure, pronouns, tense, that-vs-which
     media/             images, videos
-    procedures/        admonitions, cross-references, directional-references,
+    procedures/        cross-references, directional-references,
                        prerequisites, step-formatting, step-numbers-in-headings,
                        ui-element-names
     punctuation/       colons, ellipses, em-dash, oxford-comma, parentheses,
@@ -124,7 +124,6 @@ These files, together with sentence-length and active-voice under North stars ab
 - `grammar/pronouns.md`: if a pronoun could refer to more than one noun, replace it with the noun.
 - `grammar/conditional-sentences.md`: state the condition first, mark it with a comma, then give the instruction.
 - `procedures/step-formatting.md`: one instruction per step, imperative form.
-- `procedures/admonitions.md`: start Warning and Caution text with the command or the triggering condition, then state the risk.
 - `formatting/lists.md`: vertical-list punctuation: colon before the list, capitalize the first word of each item, period only on full-sentence items, never a comma or semicolon at the end of an item.
 - `punctuation/semicolons.md`: don't use semicolons; write two sentences instead.
 - `punctuation/parentheses.md`: use parentheses only for the approved purposes listed in the file.
@@ -147,6 +146,7 @@ Exception: contractions. ASD-STE100 prohibits them, but `voice-and-tone/contract
 - `procedures/ui-element-names.md`: bold UI labels using their exact on-screen capitalization; refer to the label directly instead of naming the element type when possible.
 - `formatting/placeholders.md`: use curly braces with lowercase_underscore for API path parameters; use angle brackets with ALL_CAPS_UNDERSCORES for every other placeholder. Format all placeholders as inline code.
 - `formatting/capitalization.md`: use sentence case everywhere except proper nouns and official product names; never use all caps for emphasis. If it's unclear whether a feature name is official, ask the contributor rather than guessing.
+- `formatting/admonitions.md`: match the admonition type to its severity using the type table (Note, Tip, Important, Caution, Warning, least to most severe); start Warning and Caution text with the command or triggering condition, then state the risk. When copy editing, evaluate every existing admonition against the type table and fix mismatches, for example a Warning used for a feature deprecation notice, which belongs in Important, not Warning. When drafting, select the correct type for each new call-out using the same table.
 - `terminology/f5-product-names.md`: look up the product in the reference table and use its First mention on first mention and its Subsequent mention on every mention after that. If the product isn't in the table, don't invent a name or shortened form. Open an issue in the style guide repository and ask the owner to add it. Open source products (NGINX Agent, NGINX Amplify, NGINX Open Source, NGINX Unit) never take the "F5" prefix. Never use trademark symbols.
 
 These checks are mandatory and apply to every copy edit and draft without exception.

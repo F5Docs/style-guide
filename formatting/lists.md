@@ -53,7 +53,7 @@ ASD-STE100 (Simplified Technical English) permits single-level vertical lists on
 
 ## Related
 
-- [Admonitions](../procedures/admonitions.md)
+- [Admonitions](admonitions.md)
 - [Sentence length](../voice-and-tone/sentence-length.md)
 - [Step formatting](../procedures/step-formatting.md)
 - [Step numbers in headings](../procedures/step-numbers-in-headings.md)

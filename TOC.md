@@ -11,6 +11,7 @@
 - [Writing error messages](error-messages/writing-error-messages.md)
 
 ## Formatting
+- [Admonitions](formatting/admonitions.md)
 - [Bold](formatting/bold.md)
 - [Capitalization](formatting/capitalization.md)
 - [Code blocks](formatting/code-blocks.md)
@@ -42,7 +43,6 @@
 - [Videos](media/videos.md)
 
 ## Procedures
-- [Admonitions](procedures/admonitions.md)
 - [Cross-references](procedures/cross-references.md)
 - [Directional references](procedures/directional-references.md)
 - [Prerequisites](procedures/prerequisites.md)

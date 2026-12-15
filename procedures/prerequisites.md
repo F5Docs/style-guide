@@ -41,7 +41,7 @@ Frame prerequisites naturally in the intro sentence rather than as a formal bloc
 
 ## Related
 
-- [Admonitions](admonitions.md)
+- [Admonitions](../formatting/admonitions.md)
 - [Second person](../voice-and-tone/second-person.md)
 - [Step formatting](step-formatting.md)
 
