@@ -20,12 +20,14 @@ Metadata must be valid YAML. Quote a value with single (`'`) or double (`"`) quo
 
 | Key | Value(s) | Purpose | Required | Notes |
 |---|---|---|---|---|
-| `title` | string | Descriptive | Required | The document's main heading (H1); the title for the doc. |
-| `weight` | integer | Structural | Required | Determines ordering in site navigation. |
-| `toc` | `true`/`false` | Structural | Optional (default `false`) | Controls visibility of the in-doc table of contents. |
+| `title` | string | Descriptive | Required | The document's main heading (H1); is used to generate the meta-title for the doc. |
+| `linkTitle` | string | Descriptive | Optional | Substitutes a shorter form of the title in sidebar navigation and breadcrumbs. Recommended if your title is over 45 characters. Do not shorten titles of landing pages or release notes. |
 | `description` | string | Descriptive | Required | Two to three sentences, used for search, SEO, content indexing, and by AI assistants generating answers that cite the page. Cover what the reader will do or learn, why it matters, and any scope limits. Doesn't appear in the rendered document. |
+| `f5-keywords` | comma-separated strings | Descriptive | Required | Terms a reader might type to find this page: product names, feature names, CLI commands, file paths, common misspellings or alternative phrasings. |
 | `f5-product` | string | Descriptive | Required | Identifies the related product. Can take more than one value as a YAML list. Use an approved product name (first-mention form, see [F5 product names](../terminology/f5-product-names.md)).  Use `Miscellaneous` only for documents that don't relate to any F5 product (for example, OSS attributions or website backend docs). |
 | `f5-content-type` | string: `concept`, `tech-specs`, `how-to`, `reference`, `tutorial`, `release-notes`, `installation-guide`, `landing-page`, `redoc`, `redirect` | Descriptive | Required | Defines the content archetype. Use the value that matches the template: getting-started and installation guides use `tutorial`. `landing-page` pages also require `f5-landing-page: true`. `redirect` pages have no content: they exist only to create a navigation entry that redirects elsewhere. |
+| `weight` | integer | Structural | Required | Determines ordering in site navigation. |
+| `toc` | `true`/`false` | Structural | Optional (default `false`) | Controls visibility of the in-doc table of contents. Only set this for long documents that cannot be split and complex multi-step processes. |
 | `f5-review-priority` | string: `high`, `medium`, `low` | Administrative | Optional (default `medium`) | Sets the review cadence: `high` = 12 weeks, `medium` = 24 weeks, `low` = 48 weeks. The catalog stores this as weeks. |
 | `f5-docs` | `DOCS-nnn` | Administrative | Automatic | Internal documentation ID (`DOCS-1`, `DOCS-2`, and so on, no zero padding) assigned by the Watchdocs catalog script in a pull request. Don't add, edit, or invent it, and leave it out of new files. |
 | `f5-files` | array of paths | Administrative | Required (include-only key) | Used only in include files, to list every location where the include is reused. The Watchdocs catalog script keeps it up to date from the `include` shortcodes. An include should be used in at least two places. If it's used in only one, inline the content instead. |
@@ -35,17 +37,12 @@ Metadata must be valid YAML. Quote a value with single (`'`) or double (`"`) quo
 | `cascade` | array | Structural | Optional | Hugo feature for applying metadata to child pages, for example EOL banners. |
 | `draft` | `true`/`false` | Administrative | Optional | Controls whether the page is published. |
 | `headless` | `true`/`false` | Structural | Optional | Indicates the page shouldn't appear in site navigation. |
+| `sidebar` | `true`/`false` | Structural | Optional | Hides the side navigation on this page. Only set for high-visibility marketing-centric pages like the ADSP category pages. |
+| `hidden` | `true`/`false` | Structural | Optional | Removes the page from sidebar navigation. Only set for client specific content that is not confidential. Confidential content also needs to be password protected. |
+| `noindex` | `true`/`false` | Structural | Optional | Prevents search engines from indexing the page. Only set for client specific content that is not confidential or for embedded files that should not show up as standalone pages (e.g. API embeds or code snippets). |
 | `layout` / `type` | string | Structural | Optional | Defines which Hugo template/layout to use, for example for EOL banners (`nms-eos-list`, `acm-eos`). |
-| `noindex` | `true`/`false` | Structural | Optional | Prevents search engines from indexing the page. |
 | `f5-personas` | array of strings | Descriptive | Required | User personas the content is for. Accepted values: `devops`, `netops`, `secops`, `support`. List every persona that applies. |
 
-## Search and discovery metadata
-
-This key isn't rendered in the product UI, but search indexes and docs-as-code tooling use it.
-
-| Key | Value(s) | Purpose | Required | Notes |
-|---|---|---|---|---|
-| `f5-keywords` | comma-separated strings | AI guidance | Required | Terms a reader might type to find this page: product names, feature names, CLI commands, file paths, common misspellings or alternative phrasings. |
 
 ## Catalog
 
