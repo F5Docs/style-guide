@@ -41,7 +41,7 @@ If a Warning or Caution uses a vertical list, put "Do not" in each item that nee
 > **Note:** BIG-IP Next Central Manager manages BIG-IP Next instances
 > only. It does not manage classic BIG-IP devices.
 
-> **Important:** This feature is deprecated. F5 will remove it in a
+> **Important:** <FEATURE_NAME> is deprecated. F5 will remove it in a
 > future release. Migrate to `<REPLACEMENT_FEATURE>` before you
 > upgrade.
 
