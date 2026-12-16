@@ -94,7 +94,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Check an existing document for the same product if you are unsure which name to use.
 
-**title**: Use an imperative verb phrase beginning with "Install". Keep it under 60 characters. Include the platform when the guide is platform-specific.
+**title**: Use an imperative verb phrase beginning with "Install". Keep it under 60 characters. Include the platform when the guide is platform-specific. If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 - Good: "Install NGINX Agent on Ubuntu"
 - Bad: "How to install NGINX Agent on Ubuntu" or "Installing NGINX Agent"

@@ -96,7 +96,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Check an existing document for the same product if you are unsure which name to use.
 
-**title**: Use a noun phrase that names the concept directly. Do not use "Understanding X" or "About X." These add words without adding meaning.
+**title**: Use a noun phrase that names the concept directly. Do not use "Understanding X" or "About X." These add words without adding meaning. Keep it under 60 characters. If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 - Good: "Coffee extraction"
 - Bad: "Understanding coffee extraction" or "About the coffee extraction process"

@@ -93,7 +93,7 @@ Each respository has a set of required metadata fields that must be included in 
 
 **product**: The product name. Check an existing document for the same product if you are unsure which name to use.
 
-**title**: Use a noun phrase ending in "technical specifications". Keep it under 60 characters.
+**title**: Use a noun phrase ending in "technical specifications". Keep it under 60 characters. If your title is over 45 characters, create a short version of the title for the sidebar and breadcrumbs using `linkTitle` front matter.
 
 - Good: "BrewMaster Controller technical specifications"
 - Good: "Espresso Engine API technical specifications"
