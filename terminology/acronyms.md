@@ -97,6 +97,7 @@ These acronyms are widely understood in the F5 technical audience and don't need
 | LLM     | Large Language Model                 |
 | MCP     | Model Context Protocol               |
 | NAT     | Network Address Translation          |
+| PDF     | Portable Document Format             |
 | PEM     | Privacy Enhanced Mail (file format)  |
 | RAM     | Random Access Memory                 |
 | REST    | Representational State Transfer      |
