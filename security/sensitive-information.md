@@ -43,6 +43,7 @@ Replace with clearly generic placeholders:
 - Password hashes: use `<PASWORD_HASH>`
 - API keys and OAuth tokens: OAuth 2 tokens start with `eY`. Search for and replace any that appear in content or screenshots.
 - UUIDs: replace with `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`
+  - Acceptable alternative: replace with descriptive placeholders such as `<USER_ID>` or `<EVENT_ID>`
 - SSH keys: replace with `<SSH_KEY>`
 - Domain names: use `example.com`, `example.net`, or `example.org` per RFC 2606
 
