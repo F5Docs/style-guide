@@ -5,7 +5,12 @@ aliases: [e.g., i.e., etc., Latin, abbreviations]
 applies-to: [all F5 docs]
 source-authority: F5 Technical Style Guide, F5 NGINX Style Guide
 supersedes:
-last-reviewed: 2026-04-02
+enforcement:
+  vale:
+    status: implemented
+    rule: F5/LatinAbbreviations.yml
+    notes: "Flags common Latin abbreviations (e.g., i.e., etc., vs.) and suggests plain-language replacements. Coverage depends on Vale scope configuration."
+last-reviewed: 2026-12-29
 ---
 
 # Latin abbreviations

@@ -5,6 +5,7 @@ aliases: []
 applies-to: [all F5 docs]
 source-authority: 
 supersedes:
+enforced-by: [] # such as [vale]
 last-reviewed: YYYY-MM-DD
 ---
 
