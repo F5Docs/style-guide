@@ -5,7 +5,7 @@ aliases: [—, em-dash, dash]
 applies-to: [all F5 docs]
 source-authority: F5 NGINX Style Guide
 supersedes:
-last-reviewed: 2026-04-02
+last-reviewed: 2026-12-29
 ---
 
 # Em dash
@@ -28,7 +28,7 @@ Avoid em dashes in technical documentation. They don't translate well for global
 
 ## Notes
 
-Don't use two hyphens (`--`) as a stand-in for an em dash. Some publishing systems render `--` as an em dash, which produces the exact character this guideline avoids; it doesn't solve the translation or readability problem, it just hides it in the source file. Use a comma, period, colon, parentheses, or semicolon instead, the same as you would for an em dash.
+Don't use two hyphens (`--`) as a stand-in for an em dash. Some publishing systems render `--` as an em dash, which produces the exact character this guideline avoids; it doesn't solve the translation or readability problem, it just hides it in the source file. Use a comma, period, colon, or parentheses instead, the same as you would for an em dash.
 
 ## Related
 
