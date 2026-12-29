@@ -5,7 +5,12 @@ aliases: [sensitive information, PII, passwords, IP addresses, placeholders]
 applies-to: [all F5 docs]
 source-authority: F5 NGINX Style Guide
 supersedes:
-last-reviewed: 2026-04-02
+enforcement:
+  vale:
+    status: partial
+    rule: F5/UUIDPlaceholders.yml
+    notes: "Guards against <..._ID> placeholders for UUID examples. This does not enforce all sensitive-information requirements."
+last-reviewed: 2026-12-29
 ---
 
 # Sensitive information

@@ -5,7 +5,12 @@ aliases: [semicolon, semicolons, punctuation]
 applies-to: [all F5 docs]
 source-authority: ASD-STE100
 supersedes:
-last-reviewed: 2026-08-07
+enforcement:
+  vale:
+    status: implemented
+    rule: F5/NoSemicolons.yml
+    notes: "Flags semicolons in prose. Does not enforce in code blocks."
+last-reviewed: 2026-12-29
 ---
 
 # Semicolons

@@ -219,6 +219,29 @@ To get the latest updates from the style guide repository:
 
 2. Open a pull request as usual.
 
+## Automation: Vale enforcement (advisory)
+
+Some style-guide topics can be enforced mechanically using the Vale linter (terminology substitutions, punctuation bans, and similar pattern-based rules). When a topic is covered by Vale, we label it so reviewers and agents can focus on higher-value checks (clarity, structure, reading level, and correctness).
+
+### Topic labeling
+
+Topics that are covered by Vale should include this front matter field:
+
+```yaml
+enforced-by: [vale]
+```
+
+Use this label only when the topic has a corresponding Vale rule that is actively used in downstream documentation repos.
+
+### Downstream Vale rule links
+
+Downstream repos that implement Vale rules should include a link back to the authoritative style-guide topic in each rule file. Example:
+
+```yaml
+link: "https://github.com/F5Docs/style-guide/blob/main/terminology/click-vs-select.md"
+```
+This keeps the style guide as the source of truth.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidance on adding or updating guidelines. Use the template in [templates/guideline-template.md](templates/guideline-template.md) for all new files.

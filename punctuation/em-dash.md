@@ -5,7 +5,12 @@ aliases: [—, em-dash, dash]
 applies-to: [all F5 docs]
 source-authority: F5 NGINX Style Guide
 supersedes:
-last-reviewed: 2026-04-02
+enforcement:
+  vale:
+    status: implemented
+    rule: F5/NoEmDash.yml
+    notes: "Flags em dashes (—) in prose. Does not enforce in code blocks."
+last-reviewed: 2026-12-29
 ---
 
 # Em dash

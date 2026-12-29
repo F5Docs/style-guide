@@ -5,7 +5,12 @@ aliases: [click, select, tap, choose, UI interaction]
 applies-to: [all F5 docs]
 source-authority: F5 Technical Style Guide, F5 NGINX Style Guide
 supersedes:
-last-reviewed: 2026-04-02
+enforcement:
+  vale:
+    status: implemented
+    rule: F5/ClickVsSelect.yml
+    notes: "Flags common inflections of 'click' and suggests 'select'. Coverage depends on Vale scope configuration."
+last-reviewed: 2026-12-29
 ---
 
 # Click vs. Select
