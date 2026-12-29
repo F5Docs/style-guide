@@ -5,7 +5,6 @@ description: >
   A drip coffee maker automates hot water flow through ground coffee, producing a full carafe with
   minimal manual effort. This guide covers countertop installation only; for built-in or under-cabinet
   models, see the model-specific installation guide supplied with your unit.
-canonical: /f5-kitchen/install/drip-coffee-maker/
 f5-content-type: installation-guide
 f5-keywords: "coffee maker, drip coffee, install, setup, carafe, filter basket, water reservoir, brew, countertop"
 f5-personas: ["devops", "netops"]
@@ -36,7 +35,7 @@ If you are installing a single-serve pod coffee maker instead of a drip model, s
 
 Place the coffee maker on the countertop before connecting it to power.
 
-1. Set the coffee maker on the countertop at least 15 cm from any wall or cabinet. The steam vent on top of the unit releases hot steam during brewing — clearance prevents heat damage to surrounding surfaces.
+1. Set the coffee maker on the countertop at least 15 cm from any wall or cabinet. The steam vent on top of the unit releases hot steam during brewing. Clearance prevents heat damage to surrounding surfaces.
 
 2. Confirm the power cord reaches the outlet without pulling taut. A taut cord is a trip hazard and can pull the unit off the counter.
 
@@ -58,7 +57,7 @@ Place the coffee maker on the countertop before connecting it to power.
 
 1. Remove the water reservoir lid or open the reservoir access panel, depending on your model. The reservoir is typically located at the back or side of the unit.
 
-2. Pour cold tap water into the reservoir up to the desired cup marking on the side of the reservoir. Each marking corresponds to one standard cup (180 ml). Do not fill above the MAX line — overfilling causes water to overflow into the unit.
+2. Pour cold tap water into the reservoir up to the desired cup marking on the side of the reservoir. Each marking corresponds to one standard cup (180 ml). Do not fill above the MAX line. Overfilling causes water to overflow into the unit.
 
 3. Replace the reservoir lid. A correctly seated lid clicks into place.
 

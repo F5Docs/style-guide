@@ -65,7 +65,7 @@ Use bold for emphasis instead. All caps is never acceptable for emphasis:
 
 Capitalize official feature names. Don't capitalize common terms that happen to describe a feature.
 
-An **official feature name** is a licensable capability or a feature with a distinct, established identity -- not just any feature or setting. If you can replace the name with a generic description and lose no meaning, it's not a proper noun. If you're unsure whether a feature name is official, contact the content strategy team before capitalizing.
+An **official feature name** is a licensable capability or a feature with a distinct, established identity, not just any feature or setting. If you can replace the name with a generic description and lose no meaning, it's not a proper noun. If you're unsure whether a feature name is official, contact the content strategy team before capitalizing.
 
 If a feature is labeled in the UI using title case, capitalize it when referring to that specific UI element or feature. Use lowercase when referring to the concept generally.
 

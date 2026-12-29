@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what component or set of entries this article covers.}
   {Sentence 2: what the reader can use this article to look up.}
   {Sentence 3 (optional): scope limits, such as the product version this applies to.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/reference/drip-coffee-maker-settings/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: reference
 f5-keywords: "{component name}, {parameter1}, {parameter2}, {keyword3}, config, settings, options, parameters"
 f5-personas: [{devops | netops | secops | support}]
@@ -19,11 +19,11 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 ## Overview
 
-{Use this reference to look up [component or entry set]. Write two to four sentences covering: what component or set of entries this article describes, what the reader can use it to look up, and any important scope or version constraints. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants — make every sentence independently meaningful. Do not start with "This article describes".}
+{Use this reference to look up [component or entry set]. Write two to four sentences covering: what component or set of entries this article describes, what the reader can use it to look up, and any important scope or version constraints. The Overview is the paragraph most likely to be surfaced verbatim by AI assistants: make every sentence independently meaningful. Do not start with "This article describes".}
 
 ---
 
-## {Entry section name — use a noun phrase, for example: "Parameters", "Configuration options", "Response fields"}
+## {Entry section name: use a noun phrase, for example: "Parameters", "Configuration options", "Response fields"}
 
 {Optional: One sentence describing what this subset of entries covers, if the heading alone is not sufficient.}
 
@@ -37,7 +37,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 ---
 
-## {Second entry section name — add when entries fall into distinct subsets with different attributes}
+## {Second entry section name: add when entries fall into distinct subsets with different attributes}
 
 {Optional: One sentence describing what this subset covers.}
 

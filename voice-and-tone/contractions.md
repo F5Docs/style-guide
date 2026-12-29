@@ -4,7 +4,7 @@ category: voice-and-tone
 aliases: [don't, can't, won't, contractions]
 applies-to: [all F5 docs]
 source-authority: F5 Modern Voice
-supersedes: ASD-STE100 (Rule 4.2 -- contractions)
+supersedes: ASD-STE100 (Rule 4.2: contractions)
 last-reviewed: 2026-08-07
 ---
 
@@ -32,7 +32,7 @@ Test by reading the sentence aloud. If the contraction sounds natural to a nativ
 
 "Y'all" and similar regional contractions are not appropriate in product documentation.
 
-ASD-STE100 (Simplified Technical English) prohibits contractions outright, so that non-native readers and machine translation get every word spelled out. This file overrides that rule for F5 documentation -- contractions matter more to F5's audience than STE100's word-for-word translatability goal does here. This is a deliberate exception, not an oversight: none of the ASD-STE100 sentence-construction rules applied elsewhere in this guide affect contraction use.
+ASD-STE100 (Simplified Technical English) prohibits contractions outright, so that non-native readers and machine translation get every word spelled out. This file overrides that rule for F5 documentation. Contractions matter more to F5's audience than STE100's word-for-word translatability goal does here. This is a deliberate exception, not an oversight: none of the ASD-STE100 sentence-construction rules applied elsewhere in this guide affect contraction use.
 
 ## Related
 

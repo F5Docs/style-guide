@@ -39,7 +39,7 @@ Don't hard-code colors in documentation or UI content. Hard-coded colors can bec
 Don't use screened or shaded backgrounds, watermarks, or other images behind text. Reduced contrast makes text harder to read and can interfere with screen readers.
 
 ### Diagrams and graphics
-Don't use screens or tints in diagrams. Use pattern and color together — never color alone — to differentiate elements.
+Don't use screens or tints in diagrams. Use pattern and color together to differentiate elements; never use color alone.
 
 ### High-contrast themes
 Content must remain legible when users apply high-contrast personalization themes. Test diagrams and UI screenshots in high-contrast mode where possible.

@@ -3,7 +3,6 @@ title: F5 Kitchen Brew Console
 description: >
   F5 Kitchen Brew Console centralizes monitoring and configuration for every connected brewer across your cafés and roasteries.
   Use it to track brew consistency, maintenance schedules, and firmware versions from one dashboard instead of checking each machine individually.
-canonical: /f5-kitchen-brew-console/
 cascade:
   logo: "Kitchen-Brew-Console-product-icon.svg"
 f5-content-type: landing-page
@@ -18,7 +17,7 @@ weight: 100
 
 ## About
 
-F5 Kitchen Brew Console makes it easy to manage connected brewers across locations and environments. The console lets you monitor and control your brewer fleet from one place — you can check extraction targets, track maintenance schedules, identify firmware that needs updating, manage user roles, and more. Brew Console is part of F5 Kitchen, which includes [F5 Kitchen components](#f5-kitchen-components).
+F5 Kitchen Brew Console makes it easy to manage connected brewers across locations and environments. The console lets you monitor and control your brewer fleet from one place: you can check extraction targets, track maintenance schedules, identify firmware that needs updating, manage user roles, and more. Brew Console is part of F5 Kitchen, which includes [F5 Kitchen components](#f5-kitchen-components).
 
 ## Featured content
 

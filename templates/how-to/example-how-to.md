@@ -5,7 +5,6 @@ description: >
   Pour-over brewing gives you precise control over extraction time and water temperature, which
   produces a cleaner, more flavorful cup than automatic drip machines.
   This guide covers a single serving; scale the coffee and water quantities proportionally for larger batches.
-canonical: /f5-kitchen/how-to/prepare-pour-over-coffee/
 f5-content-type: how-to
 f5-keywords: "pour-over, coffee, brew, filter, kettle, grind, V60, Chemex, hand grinder"
 f5-personas: ["devops", "netops"]

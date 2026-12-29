@@ -71,7 +71,7 @@ last-reviewed: YYYY-MM-DD
 - **`aliases`**: Alternative terms a writer might search for. Use a YAML list.
 - **`applies-to`**: Default is `[all F5 docs]` unless the rule is scoped to a single product or doc set.
 - **`source-authority`**: The guide or guides this rule originates from. Required. Use one or more of the values in the table below. If the rule is original to this guide with no prior source, use `F5 Technical Writing Style Guide`.
-- **`supersedes`**: Name the specific rule this guideline overrides, for example `ASD-STE100 (Rule 4.2 -- contractions)`. Include the key with an empty value when nothing is superseded.
+- **`supersedes`**: Name the specific rule this guideline overrides, for example `ASD-STE100 (Rule 4.2: contractions)`. Include the key with an empty value when nothing is superseded.
 - **`last-reviewed`**: Set to today's date in ISO 8601 format (`YYYY-MM-DD`) when creating or updating a file.
 
 ### Source authority values

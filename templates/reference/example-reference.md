@@ -1,12 +1,11 @@
 ---
-title: Drip coffee maker — settings and indicators
+title: Drip coffee maker settings and indicators
 description: >
   Use this reference to look up all user-configurable settings and indicator light states for a
   standard drip coffee maker. Each entry includes the setting name, accepted values, the default
   value, and a description of its effect on the brew. This reference applies to drip coffee makers
   with a manual control panel; models with a digital display may include additional settings not
   listed here.
-canonical: /f5-kitchen/reference/drip-coffee-maker-settings/
 f5-content-type: reference
 f5-keywords: "coffee maker, drip coffee, brew strength, keep-warm, indicator light, settings, carafe, filter basket, water reservoir, configuration"
 f5-personas: ["devops", "netops"]

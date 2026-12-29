@@ -12,7 +12,7 @@ last-reviewed: 2026-08-07
 
 ## Guidance
 
-Use simple present tense. Avoid future tense for describing system behavior -- the system does things, it doesn't "will do" things.
+Use simple present tense. Avoid future tense for describing system behavior. The system does things; it doesn't "will do" things.
 
 ## Examples
 
@@ -47,7 +47,7 @@ Do not use present perfect, past perfect, present progressive, past progressive,
 Future tense is acceptable when describing something that genuinely happens later as a consequence:
 > After you restart the service, the new configuration takes effect.
 
-Use present tense even when describing older product versions -- some users are still using those versions in the present:
+Use present tense even when describing older product versions. Some users are still using those versions in the present:
 - Don't: The feature was introduced in BIG-IP 10.x.
 - Do: The feature is available in BIG-IP 10.x and later.
 

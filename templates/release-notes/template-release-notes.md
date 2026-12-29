@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what product and version range these release notes cover.}
   {Sentence 2: the most significant change or theme of the release.}
   {Sentence 3 (optional): any scope limits, such as platform or edition.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/nbeamex-coffee/release-notes/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: release-notes
 f5-keywords: "{product name}, release notes, changelog, {version}, new features, resolved issues"
 f5-personas: [{devops | netops | secops | support}]
@@ -23,7 +23,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 {Month Day, Year}
 
-{Optional: High-level summary — one to three sentences summarizing the most important changes in this release. Omit for small releases.}
+{Optional: High-level summary: one to three sentences summarizing the most important changes in this release. Omit for small releases.}
 
 ---
 
@@ -39,7 +39,7 @@ weight: 100 "{Weight number describes the position in the table of contents. Low
 
 This release includes the following updates:
 
-- **{Feature title — concise noun phrase summarizing the feature}**
+- **{Feature title: concise noun phrase summarizing the feature}**
 
   {Two to four sentences. Describe what the feature does and how it benefits the user. Answer: "What can I now do that I could not do before?" Link to the full documentation.}
 
@@ -51,7 +51,7 @@ This release includes the following updates:
 
 This release has the following changes to default behavior:
 
-- **{Change title — concise noun phrase summarizing the change}**
+- **{Change title: concise noun phrase summarizing the change}**
 
   {One to three sentences. Describe what changed, what the previous behavior was, and what the new behavior is. Link to the documentation that covers the new behavior.}
 

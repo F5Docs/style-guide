@@ -4,7 +4,7 @@ description: >
   {Sentence 1: what skill the reader will learn and what they will build or produce.}
   {Sentence 2: why that skill matters or what it enables.}
   {Sentence 3 (optional): intended audience and any assumed knowledge.}
-canonical: {The URL path of the authoritative version of this content, for example /f5-kitchen/tutorials/brew-pour-over-coffee-with-a-burr-grinder/.}
+canonical:  # Delete this line unless another doc set has a page that should rank instead of this one. Enter that URL, or TODO if you're not sure.
 f5-content-type: tutorial
 f5-keywords: "{product name}, {skill}, {keyword3}, tutorial, learn, step by step, beginner"
 f5-personas: [{devops | netops | secops | support}]
@@ -23,13 +23,13 @@ In this tutorial, you will {one sentence stating what the reader will do and lea
 
 It is intended for {audience}. It assumes that you have basic knowledge of:
 
-- {Concept 1 — link to background documentation if available.}
+- {Concept 1: link to background documentation if available.}
 - {Concept 2}
 - {Concept 3}
 
 By the end of this tutorial, you will be able to:
 
-- {Learning objective 1 — start with an action verb: "Configure", "Build", "Connect", "Deploy".}
+- {Learning objective 1: start with an action verb: "Configure", "Build", "Connect", "Deploy".}
 - {Learning objective 2}
 - {Learning objective 3}
 
@@ -55,17 +55,17 @@ Before you begin, ensure you have:
 
 ---
 
-## {Task section name — use a bare infinitive verb phrase, for example: "Prepare the environment"}
+## {Task section name: use a bare infinitive verb phrase, for example: "Prepare the environment"}
 
 {Optional: One sentence stating what the reader will accomplish in this task section and why it matters.}
 
-1. {Step — start with a verb. Orient the user first: state what file to open or screen to navigate to.}
+1. {Step: start with a verb. Orient the user first: state what file to open or screen to navigate to.}
 
     {Optional: One to two sentences explaining why this step is done. This is what distinguishes a tutorial from a how-to guide.}
 
-    ```{language} {code sample — include all required import statements and inline comments} ```
+    ```{language} {code sample: include all required import statements and inline comments} ```
 
-    {Outcome sentence — describe what the step does or what the reader should observe.}
+    {Outcome sentence: describe what the step does or what the reader should observe.}
 
 2. {Step.}
 
@@ -98,7 +98,7 @@ Before you begin, ensure you have:
 
 In this tutorial, you:
 
-- {Specific thing the reader did and what it demonstrated or produced — do not copy the learning objectives word for word.}
+- {Specific thing the reader did and what it demonstrated or produced: do not copy the learning objectives word for word.}
 - {Specific thing.}
 - {Specific thing.}
 
@@ -106,6 +106,6 @@ In this tutorial, you:
 
 ## Next steps
 
-- [{Related tutorial or how-to title}]({link}) — {One sentence describing what it covers and how it builds on this tutorial.}
-- [{Second related guide title}]({link}) — {One sentence describing what it covers.}
-- [{Reference or concept topic title}]({link}) — {One sentence describing what it covers.}
+- [{Related tutorial or how-to title}]({link}): {One sentence describing what it covers and how it builds on this tutorial.}
+- [{Second related guide title}]({link}): {One sentence describing what it covers.}
+- [{Reference or concept topic title}]({link}): {One sentence describing what it covers.}

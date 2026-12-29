@@ -33,7 +33,7 @@ Never use a colon to introduce a table.
 
 Don't use tables as page layout tools or visual dividers.
 
-Use parallel structure within columns — each cell in a column should follow the same grammatical pattern.
+Use parallel structure within columns. Each cell in a column should follow the same grammatical pattern.
 
 Include a header row. Use sentence case for all header text.
 

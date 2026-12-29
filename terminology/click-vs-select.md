@@ -31,10 +31,10 @@ Always use "select" for UI interactions. Never use "click." "Select" is device-a
 This applies to all UI interactions regardless of element type: buttons, checkboxes, tabs, list items, menu items, and icons.
 
 Other interaction verbs to use in the right context:
-- "enter" — for typing data into a box
-- "type" — for command-line input
-- "clear" — for deselecting a checkbox
-- "hover over" — for tooltip or reveal interactions
+- "enter": for typing data into a box
+- "type": for command-line input
+- "clear": for deselecting a checkbox
+- "hover over": for tooltip or reveal interactions
 
 Do not use: click, hit, press (except for physical keyboard keys), check, uncheck, unselect, deselect, choose.
 
@@ -45,7 +45,7 @@ Do not use: click, hit, press (except for physical keyboard keys), check, unchec
 
 ## Related
 
-- [Login vs. Log in](login-vs-log-in.md)
+- [Login, log in, and sign in](login-vs-log-in.md)
 - [Step formatting](../procedures/step-formatting.md)
 - [UI element names](../procedures/ui-element-names.md)
 

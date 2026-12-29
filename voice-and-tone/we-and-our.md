@@ -12,7 +12,7 @@ last-reviewed: 2026-04-03
 
 ## Guidance
 
-Avoid "we" and "our" in technical documentation. They're ambiguous — the reader can't tell if "we" means F5, the development team, or the user and F5 together. Write from the user's perspective using "you" instead, or name F5 explicitly.
+Avoid "we" and "our" in technical documentation. They're ambiguous: the reader can't tell if "we" means F5, the development team, or the user and F5 together. Write from the user's perspective using "you" instead, or name F5 explicitly.
 
 ## Examples
 

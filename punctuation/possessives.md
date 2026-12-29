@@ -1,6 +1,6 @@
 ---
 title: Possessives
-category: terminology
+category: punctuation
 aliases: [possessives, apostrophe, ownership, product names]
 applies-to: [all F5 docs]
 source-authority: F5 Technical Style Guide, F5 Brand Style Guide

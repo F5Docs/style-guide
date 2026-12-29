@@ -1,6 +1,6 @@
 ---
 title: Directional references
-category: grammar
+category: procedures
 aliases: [directional, left, right, above, below, upper, lower, position, location]
 applies-to: [all F5 docs]
 source-authority: F5 Technical Style Guide, Microsoft Style Guide
@@ -21,7 +21,7 @@ Don't use position words to describe where a UI element is on the page or where 
 
 > In the **Tunnel Location** section, select a destination location.
 
-> For more information, see the *Virtual servers* section.
+> For more information, see the [Virtual servers](link) section.
 
 **Don't:**
 > In the left column menu, select **Manage**.

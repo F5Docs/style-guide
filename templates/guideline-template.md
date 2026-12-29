@@ -24,7 +24,7 @@ last-reviewed: YYYY-MM-DD
 
 ## Notes
 
-[Edge cases, exceptions, or context. Optional — omit if there's nothing to add.]
+[Edge cases, exceptions, or context. Optional: omit if there's nothing to add.]
 
 ## Related
 

@@ -62,9 +62,9 @@ Not every error will have all four parts. Include what applies.
 
 ### Do
 - Focus on the problem, not the user's actions
-- Use plain language — describe the situation as you would to a colleague
-- Be specific — give the user enough information to self-solve
-- Explain why the error happened when you can — it helps the user decide what to do next
+- Use plain language. Describe the situation as you would to a colleague.
+- Be specific. Give the user enough information to self-solve.
+- Explain why the error happened when you can. It helps the user decide what to do next.
 - Suggest a specific next step that is likely to resolve the issue, not just "try again"
 
 ### Don't
@@ -80,7 +80,7 @@ Not every error will have all four parts. Include what applies.
   - Do: "A workspace with that name already exists. Enter a unique name."
 
 ### Try again
-Only suggest "try again" when the error is likely transient — for example, a network timeout or a temporary service outage. If the error is deterministic (the same input will produce the same error), "try again" is unhelpful. Instead, tell the user what to change:
+Only suggest "try again" when the error is likely transient, for example, a network timeout or a temporary service outage. If the error is deterministic (the same input will produce the same error), "try again" is unhelpful. Instead, tell the user what to change:
 
 - Don't: "Your changes could not be saved. Try again."
 - Do: "Your changes could not be saved because the session timed out. Sign in again and reapply your changes."
@@ -107,7 +107,7 @@ It's acceptable to include "please" in error messages when the problem is caused
 
 > The network connection was lost. Please reenter your password.
 
-This is the only exception to the [Please and Thank You](../voice-and-tone/please-and-thank-you.md) rule — "thank you" has no exception anywhere.
+This is the only exception to the [Please and Thank You](../voice-and-tone/please-and-thank-you.md) rule. "Thank you" has no exception anywhere.
 
 ## Related
 
