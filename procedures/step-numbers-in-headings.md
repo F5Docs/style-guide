@@ -5,7 +5,7 @@ aliases: [step prefix, step X, numbered headings, step labels in headings]
 applies-to: [all F5 docs]
 source-authority: F5 Technical Writing Style Guide
 supersedes:
-last-reviewed: 2026-06-09
+last-reviewed: 2026-12-29
 ---
 
 # Step numbers in headings
@@ -50,6 +50,8 @@ Don't use "Step X:" prefixes in headings. Use a task-based heading without a num
 ## Notes
 
 If a procedure has multiple major phases that are not simple sequential steps (for example, planning, configuring, and validating), it may be appropriate to use descriptive H2 or H3 headings to separate them. These headings should still describe the task, not label it with a number.
+
+Getting started guides are an exception. They use `Step 1.1:`, `Step 1.2:`, and similar prefixes to show the relationship between parts and steps. Follow the getting started template for these headings.
 
 ## Related
 
